@@ -1,4 +1,29 @@
 {
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "headlines": [
+      {
+        "date": "2026-11-28",
+        "html": "<a href=\"https://xinwen.bjd.com.cn/content/s6b0ade90d5de4aef010fea63.html\" target=\"_blank\" rel=\"noopener\"><strong>베이징, ‘천광1호’ 우주 연산 시험 플랫폼 외부 개방</strong>: 11월 27일 열린 행사에서 위성의 연산·전력·방열 자원을 연구기관과 기업에 제공한다고 발표했습니다. 위성 영상 해석용 AI 엔진 SUICE V0.1도 함께 공개했습니다. — (베이징국제과학기술혁신센터·중국과학보)</a>"
+      }
+    ],
+    "summary_html": "<strong>① 베이징싱천미래공간기술연구원(베이징국제과학기술혁신센터, 11/28)</strong> — (2026-11-28) 2026년 11월 27일 연구원이 ‘천광1호 01’의 연산·전력·방열 자원을 외부 연구용으로 개방했습니다. 발표에 따르면 400kg급 시험위성은 최대 전력 6kW, INT4 기준 2만5000TOPS의 연산 장치를 탑재했습니다. AI 학습·추론과 탑재체 검증을 지원하며, 위성 영상 해석용 SUICE V0.1도 함께 공개했습니다. 궤도 시험 서비스 개시로, 대규모 상용 데이터센터 가동을 뜻하지는 않습니다. [발표 내용](https://xinwen.bjd.com.cn/content/s6b0ade90d5de4aef010fea63.html) 편집적 해석으로는, 이번 변화의 핵심은 다른 연구진도 직접 위성을 만들고 발사하지 않고 실제 궤도에서 연산 장비와 AI 모델을 시험할 기회를 얻는다는 점입니다. 앞으로 공개될 이용 조건과 반복 운용 결과가 서비스의 활용도를 판단할 근거가 됩니다. 발표된 연산 수치는 INT4 연산 조건의 값이므로 정밀도·작업 조건이 다른 위성이나 지상 GPU의 성능과 단순 비교하지 않습니다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://xinwen.bjd.com.cn/content/s6b0ade90d5de4aef010fea63.html",
+        "label": "xinwen.bjd.com.cn"
+      },
+      {
+        "url": "https://news.sciencenet.cn/htmlnews/2026/11/575445.shtm",
+        "label": "sciencenet.cn"
+      }
+    ],
+    "video": {
+      "id": "1oFiiwrc7Zc",
+      "title": "천광1호, 위성 연산·전력·방열 자원 외부 개방"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-11-28": {
     "date": "2026-11-28",
     "headlines": [
