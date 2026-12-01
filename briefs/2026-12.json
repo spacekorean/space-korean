@@ -1,0 +1,27 @@
+{
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "headlines": [
+      {
+        "date": "2026-11-29",
+        "html": "<a href=\"https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml\" target=\"_blank\" rel=\"noopener\"><strong>중국 우주 클라우드 검증 위성 2기 목표 궤도 진입…상호 연결 시험 계획</strong>: — China News Service</a>"
+      }
+    ],
+    "summary_html": "<strong>① 중국 우주 클라우드 검증 위성 2기 목표 궤도 진입…상호 연결 시험 계획(China News Service)</strong> — 2026년 11월 29일 톈지윈 우주 클라우드 기술 검증 01·02호가 타이위안 위성발사센터에서 창정 6C 로켓으로 발사돼 목표 궤도에 진입했다고 신화통신이 보도했습니다. 중국신문사가 전한 중국과학원 공천정보혁신연구원 발표에 따르면, 두 위성은 해당 시리즈의 첫 위성 쌍입니다. 위성 간 네트워크 연결과 우주 기반 클라우드 정보 서비스를 시험할 계획입니다. 긴급 대응·재난 피해 경감과 농업 관측이 활용 목표입니다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
+        "label": "chinanews.com.cn"
+      },
+      {
+        "url": "https://www.news.cn/tech/20261129/607dbce17bf640bab3823dee8deb9d37/c.html",
+        "label": "cn"
+      }
+    ],
+    "video": {
+      "id": "LxEQr4e9ufY",
+      "title": "중국 우주 클라우드 검증 위성 2기 목표 궤도 진입"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  }
+}

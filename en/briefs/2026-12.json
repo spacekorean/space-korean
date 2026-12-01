@@ -1,0 +1,28 @@
+{
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "headlines": [
+      {
+        "date": "2026-11-29",
+        "html": "<a href=\"https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml\" target=\"_blank\" rel=\"noopener\"><strong>China’s 2 space-cloud test satellites reach intended orbits; interconnection tests planned</strong>: — China News Service</a>"
+      }
+    ],
+    "summary_html": "<strong>① China’s 2 space-cloud test satellites reach intended orbits; interconnection tests planned(China News Service)</strong> — Xinhua reported that Tianji Cloud technology verification satellites 01 and 02 launched on November 29, 2026, from Taiyuan Satellite Launch Center aboard a Long March 6C rocket and reached their intended orbits. According to the Aerospace Information Research Institute of the Chinese Academy of Sciences, as reported by China News Service, they are the first pair in the series. The planned tests cover satellite networking and interconnection and networked, cloud-based space information services. Intended applications include emergency response, disaster mitigation and agricultural monitoring.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
+        "label": "chinanews.com.cn"
+      },
+      {
+        "url": "https://www.news.cn/tech/20261129/607dbce17bf640bab3823dee8deb9d37/c.html",
+        "label": "cn"
+      }
+    ],
+    "video": {
+      "id": "LxEQr4e9ufY",
+      "title": "중국 우주 클라우드 검증 위성 2기 목표 궤도 진입",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  }
+}

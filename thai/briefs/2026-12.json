@@ -1,0 +1,28 @@
+{
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "headlines": [
+      {
+        "date": "2026-11-29",
+        "html": "<a href=\"https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml\" target=\"_blank\" rel=\"noopener\"><strong>ดาวเทียมทดสอบคลาวด์อวกาศจีน 2 ดวงถึงวงโคจรเป้าหมาย วางแผนทดสอบเชื่อมต่อ</strong>: — China News Service</a>"
+      }
+    ],
+    "summary_html": "<strong>① ดาวเทียมทดสอบคลาวด์อวกาศจีน 2 ดวงถึงวงโคจรเป้าหมาย วางแผนทดสอบเชื่อมต่อ(China News Service)</strong> — Xinhua รายงานว่าดาวเทียมทดสอบเทคโนโลยี Tianji Cloud 01 และ 02 ถูกปล่อยเมื่อวันที่ 29 พฤศจิกายน 2026 จาก Taiyuan Satellite Launch Center ด้วย Long March 6C และเข้าสู่วงโคจรเป้าหมายแล้ว ตามประกาศของ Aerospace Information Research Institute, Chinese Academy of Sciences ที่ China News Service รายงาน ดาวเทียมทั้งสองเป็นคู่แรกของชุดนี้ มีแผนทดสอบการสร้างเครือข่ายและการเชื่อมต่อระหว่างดาวเทียม รวมถึงบริการสารสนเทศอวกาศแบบคลาวด์ เป้าหมายการใช้งานได้แก่การรับมือเหตุฉุกเฉิน การลดภัยพิบัติ และการติดตามการเกษตร<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
+        "label": "chinanews.com.cn"
+      },
+      {
+        "url": "https://www.news.cn/tech/20261129/607dbce17bf640bab3823dee8deb9d37/c.html",
+        "label": "cn"
+      }
+    ],
+    "video": {
+      "id": "LxEQr4e9ufY",
+      "title": "중국 우주 클라우드 검증 위성 2기 목표 궤도 진입",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  }
+}
