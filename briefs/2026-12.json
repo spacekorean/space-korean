@@ -1,4 +1,41 @@
 {
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "headlines": [
+      {
+        "date": "2026-12-01",
+        "html": "<a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\" target=\"_blank\" rel=\"noopener\"><strong>엔비디아, SpaceX와 공동 설계한 궤도 데이터센터용 Kyber Galaxy 발표</strong>: — NVIDIA Newsroom</a>"
+      }
+    ],
+    "summary_html": "<strong>① 엔비디아, SpaceX와 공동 설계한 궤도 데이터센터용 Kyber Galaxy 발표(NVIDIA Newsroom)</strong> — 엔비디아는 2026년 12월 1일 SpaceX와 공동 설계한 궤도 데이터센터용 컴퓨팅 설계 Kyber Galaxy를 발표했다. 회사에 따르면 Vera Rubin NVL72 기반 설계에 Rubin GPU 72개와 Vera CPU 36개가 들어가며, 크기는 지상용 Vera Rubin NVL72의 1/3이다. 발표된 설계에는 방사선 내성과 단일 사건 오류 복구 기능이 포함된다. 열은 액체 냉각 회로와 전개식 방열판을 통해 우주로 내보내도록 설계됐다. 엔비디아는 지상에서 발생하는 AI 추론 작업을 수행하고 위성 관측 데이터를 수집 지점 가까이에서 처리하는 데 활용할 계획이다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+        "label": "nvidianews.nvidia.com"
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/americas/nvidia-spacex-unveil-ai-computing-system-for-orbital-data-centers/4144165",
+        "label": "mobil.aa.com.tr"
+      },
+      {
+        "url": "https://www.constellationr.com/insights/news/nvidia-shrinks-vera-rubin-nvl72-system-space",
+        "label": "constellationr.com"
+      },
+      {
+        "url": "https://stockanalysis.com/news/nvidia-kyber-galaxy-space-computer-spacex/",
+        "label": "stockanalysis.com"
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/nvidia-spacex-kyber-galaxy-orbital-data-centres/",
+        "label": "driveteslacanada.ca"
+      }
+    ],
+    "video": {
+      "id": "2Z0mXkKOgRQ",
+      "title": "엔비디아가 공개한 Kyber Galaxy, SpaceX와 공동 설계"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-01": {
     "date": "2026-12-01",
     "headlines": [

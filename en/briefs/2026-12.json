@@ -1,4 +1,42 @@
 {
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "headlines": [
+      {
+        "date": "2026-12-01",
+        "html": "<a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\" target=\"_blank\" rel=\"noopener\"><strong>NVIDIA announces Kyber Galaxy orbital data center computing design, codesigned with SpaceX</strong>: — NVIDIA Newsroom</a>"
+      }
+    ],
+    "summary_html": "<strong>① NVIDIA announces Kyber Galaxy orbital data center computing design, codesigned with SpaceX(NVIDIA Newsroom)</strong> — On December 1, 2026, NVIDIA announced Kyber Galaxy, a computing design for orbital data centers, codesigned with SpaceX. According to NVIDIA, the Vera Rubin NVL72-based design combines 72 Rubin GPUs and 36 Vera CPUs and is one-third the size of the terrestrial Vera Rubin NVL72. The announced design includes radiation tolerance and single-event upset recovery. Liquid-cooling loops and deployable radiators are designed to release heat into space. NVIDIA intends the system to handle AI inference workloads originating on Earth and process satellite observation data near where it is collected.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+        "label": "nvidianews.nvidia.com"
+      },
+      {
+        "url": "https://mobil.aa.com.tr/en/americas/nvidia-spacex-unveil-ai-computing-system-for-orbital-data-centers/4144165",
+        "label": "mobil.aa.com.tr"
+      },
+      {
+        "url": "https://www.constellationr.com/insights/news/nvidia-shrinks-vera-rubin-nvl72-system-space",
+        "label": "constellationr.com"
+      },
+      {
+        "url": "https://stockanalysis.com/news/nvidia-kyber-galaxy-space-computer-spacex/",
+        "label": "stockanalysis.com"
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/nvidia-spacex-kyber-galaxy-orbital-data-centres/",
+        "label": "driveteslacanada.ca"
+      }
+    ],
+    "video": {
+      "id": "uibvv1Pew4I",
+      "title": "[EN] 261202 [EN] NVIDIA Unveils Kyber Galaxy, Codesigned With SpaceX",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-01": {
     "date": "2026-12-01",
     "headlines": [
