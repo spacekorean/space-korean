@@ -353,6 +353,8 @@
     function getJSON(u) { return fetch(u + (u.indexOf('?') === -1 ? '?' : '&') + 'v=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); }); }
 
     function cardHTML(c, isLatest) {
+      // Old cached shards must not turn a Korean upload into an English video link.
+      var video = c.video && c.video.lang === 'en' && !c.video.ko_audio ? c.video : null;
       var edition = isLatest ? L.editionLatest : L.edition;
       var hls = (c.headlines || []).map(function (h) {
         var ds = h.date ? '<span class="hl-date">' + esc(h.date) + '</span>' : '';
@@ -365,14 +367,14 @@
       return '<div class="card' + (isLatest ? ' open' : '') + '" id="brief-' + esc(c.date) + '">'
         + '<div class="card-header" onclick="toggleCard(this)">'
         + '<div class="card-meta"><span class="card-date">' + pretty(c.date) + '</span>'
-        + (c.video ? '<span class="card-video-badge">' + L.videoBadge + '</span>' : '') + '</div>'
+        + (video ? '<span class="card-video-badge">' + L.videoBadge + '</span>' : '') + '</div>'
         + '<div class="card-title-row"><div class="card-edition">' + edition + '</div>'
         + '<div class="card-count">' + L.countOne((c.headlines || []).length) + '</div></div>'
         + '<div class="toggle-icon">▼</div></div>'
         + '<div class="card-body">'
-        + (c.video ? '<a class="video-cta" href="https://youtube.com/shorts/' + esc(c.video.id) + '" target="_blank" rel="noopener">'
-            + '<span class="play">\u25B6</span><span><span class="vc-main">' + L.videoCta + (c.video.ko_audio ? ' · Korean audio' : '') + '</span>'
-            + '<span class="vc-sub">' + esc(c.video.title || '') + '</span></span></a>' : '')
+        + (video ? '<a class="video-cta" href="https://youtube.com/shorts/' + esc(video.id) + '" target="_blank" rel="noopener">'
+            + '<span class="play">\u25B6</span><span><span class="vc-main">' + L.videoCta + '</span>'
+            + '<span class="vc-sub">' + esc(video.title || '') + '</span></span></a>' : '')
         + '<div class="section-title">' + L.section + '</div>'
         + '<ul class="headline-list">' + hls + '</ul>'
         + '<div class="summary-box"><div class="summary-label">' + L.summary + '</div>'

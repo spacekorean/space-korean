@@ -21,12 +21,7 @@
         "url": "https://spacenews.com/u-s-air-force-awards-antares-161-million-to-advance-nuclear-reactor-for-space/",
         "label": "SpaceNews"
       }
-    ],
-    "video": {
-      "id": "MsBR9TkXV3Y",
-      "title": "소피아 스페이스 삼억 달러 위성 컴퓨팅, 미공군 우주 원자로 계약",
-      "ko_audio": true
-    }
+    ]
   },
   "2026-09-12": {
     "date": "2026-09-12",
@@ -58,12 +53,7 @@
         "url": "https://spacenews.com/amazon-leo-planning-to-begin-initial-services-by-end-of-the-year/",
         "label": "SpaceNews"
       }
-    ],
-    "video": {
-      "id": "jvSh66NedFQ",
-      "title": "스타십, 사상 첫 궤도 데이터센터 탑재체 싣는다",
-      "ko_audio": true
-    }
+    ]
   },
   "2026-09-11": {
     "date": "2026-09-11",
@@ -95,12 +85,7 @@
         "url": "https://satnews.com/2026/09/10/trustpoint-contracts-endurosat-us-to-manufacture-40-satellites-for-c-band-pnt-constellation/",
         "label": "satnews.com"
       }
-    ],
-    "video": {
-      "id": "hoScIzHI8jw",
-      "title": "로프트 오비탈, 미스트랄 AI 위성 오십 기에 십억 달러 투자",
-      "ko_audio": true
-    }
+    ]
   },
   "2026-09-10": {
     "date": "2026-09-10",
@@ -128,12 +113,7 @@
         "url": "https://spacenews.com/fcc-to-draw-line-under-constellation-environmental-review-exemption/",
         "label": "SpaceNews"
       }
-    ],
-    "video": {
-      "id": "NbPoztBMEy0",
-      "title": "이클립스 스페이스, 100kW 궤도 AI 위성 '서지샛' 공개",
-      "ko_audio": true
-    }
+    ]
   },
   "2026-09-09": {
     "date": "2026-09-09",
@@ -157,12 +137,7 @@
         "url": "https://spacenews.com/the-exploration-company-raises-450-million/",
         "label": "SpaceNews"
       }
-    ],
-    "video": {
-      "id": "T9jyON3f4Kc",
-      "title": "스토크 스페이스 십억 달러·노바 블록2 공개 — 유럽도 닉스에 $450M",
-      "ko_audio": true
-    }
+    ]
   },
   "2026-09-08": {
     "date": "2026-09-08",
@@ -178,12 +153,7 @@
         "url": "https://spacenews.com/pixxel-raises-100-million-to-expand-satellite-production-across-india-and-us/",
         "label": "SpaceNews"
       }
-    ],
-    "video": {
-      "id": "MBMY2sdhRA8",
-      "title": "픽셀, 1억 달러 조달 — 인도 우주기업 사상 최대",
-      "ko_audio": true
-    }
+    ]
   },
   "2026-09-07": {
     "date": "2026-09-07",
@@ -203,12 +173,7 @@
         "url": "https://spacenews.com/think-tank-warns-europes-orbital-compute-gap-is-widening/",
         "label": "SpaceNews"
       }
-    ],
-    "video": {
-      "id": "Vf2GWvOMyfg",
-      "title": "이자르 에어로스페이스, 유럽 최초 민간 궤도 발사 성공",
-      "ko_audio": true
-    }
+    ]
   },
   "2026-09-02": {
     "date": "2026-09-02",
@@ -248,11 +213,6 @@
         "url": "https://www.northwoodspace.io/blog/northwood-raises-100m-series-b",
         "label": "northwoodspace.io"
       }
-    ],
-    "video": {
-      "id": "GKT47hI7BCU",
-      "title": "OHB, IRIS² 위성 18기 수주 — 유럽 자립 위성망 시동",
-      "ko_audio": true
-    }
+    ]
   }
 }
