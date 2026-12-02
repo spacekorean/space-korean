@@ -1,4 +1,34 @@
 {
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "headlines": [
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://www.thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first\" target=\"_blank\" rel=\"noopener\"><strong>Cisco–Thales Alenia Space ร่วมออกแบบโครงสร้างพื้นฐานการประมวลผลในวงโคจรของยุโรป</strong>: — Thales Alenia Space</a>"
+      }
+    ],
+    "summary_html": "<strong>① Cisco–Thales Alenia Space ร่วมออกแบบโครงสร้างพื้นฐานการประมวลผลในวงโคจรของยุโรป(Thales Alenia Space)</strong> — วันที่ 2 ธันวาคม 2026 Cisco และ Thales Alenia Space ประกาศความร่วมมือเชิงกลยุทธ์เพื่อออกแบบโครงสร้างพื้นฐานการประมวลผลในวงโคจรของยุโรป ANSA รายงานว่า ความร่วมมือนี้ผสานความเชี่ยวชาญด้านเครือข่ายและความปลอดภัยของ Cisco กับความเชี่ยวชาญด้านการออกแบบและผลิตระบบอวกาศ รวมถึงโครงสร้างพื้นฐานในวงโคจรของ Thales Alenia Space Reuters รายงานว่า Thales Alenia Space ตั้งเป้านำขีดความสามารถการประมวลผลขั้นต้นไปใช้งานในวงโคจรภายในปี 2030 ส่วนขีดความสามารถปฏิบัติการเต็มรูปแบบ บริษัทตั้งเป้าไว้ในช่วงต้นทศวรรษ 2030<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first",
+        "label": "thalesaleniaspace.com"
+      },
+      {
+        "url": "https://www.channelnewsasia.com/business/thales-alenia-space-cisco-announce-orbit-ai-partnership-6598641",
+        "label": "channelnewsasia.com"
+      },
+      {
+        "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/02/ok-al-progetto-per-i-primi-data-center-europei-in-orbita_5b9acb72-a2a1-4b5a-b676-1e988371e66b.html",
+        "label": "ansa.it"
+      }
+    ],
+    "video": {
+      "id": "-bwqUDg3u8s",
+      "title": "시스코·탈레스 알레니아 스페이스, 유럽 궤도 컴퓨팅 설계 협력",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-02": {
     "date": "2026-12-02",
     "headlines": [
