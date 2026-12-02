@@ -6,3 +6,5 @@
 .feature-video-link small{display:block;font-size:13px;font-weight:400;color:#c0a7ad;margin-top:4px}.video-external{margin-left:auto;color:#ffbdba}
 .feature-video p{font-size:13px;line-height:1.7;margin:14px 0 0;color:#b9b4c0}
 @media(max-width:680px){.feature-video{padding:18px}.feature-video-link{font-size:17px;gap:12px}.video-play{width:40px;height:40px;font-size:16px}.feature-video p{font-size:12px}}
+
+.chapter-nav span{flex:0 0 2ch;white-space:nowrap}.feature-video-link{display:block}
