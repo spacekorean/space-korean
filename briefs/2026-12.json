@@ -1,4 +1,29 @@
 {
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "headlines": [
+      {
+        "date": "2026-12-03",
+        "html": "<a href=\"https://www.synspective.com/jp/news/ubotica_phantomspace/\" target=\"_blank\" rel=\"noopener\"><strong>신스펙티브·유보티카·팬텀 스페이스, 궤도 SAR AI 공동 실증 계획</strong>: — Synspective Inc.</a>"
+      }
+    ],
+    "summary_html": "<strong>① 신스펙티브·유보티카·팬텀 스페이스, 궤도 SAR AI 공동 실증 계획(Synspective Inc.)</strong> — 신스펙티브는 2026년 12월 3일 미국 법인을 통해 유보티카, 팬텀 스페이스와 SAR 관측 데이터를 궤도에서 AI로 처리하는 공동 실증 협약을 체결했다고 발표했습니다. 신스펙티브에 따르면, 유보티카 AI를 탑재할 팬텀 클라우드 실증 위성 2기가 스트릭스와 함께 참여할 예정입니다. 신스펙티브가 밝힌 계획은 3세대 스트릭스의 SAR 데이터를 팬텀 클라우드로 전송해 유보티카 AI가 궤도에서 분석하는 것으로, 거의 실시간으로 정보를 제공하는 것이 목표입니다. 궤도상 AI 탐지·평가 결과를 추가 관측에 활용해 서로 다른 컨스텔레이션의 관측·판단·재관측을 지상을 거치지 않고 연계할 구상입니다. 팬텀 스페이스는 같은 날 이 2기를 자사의 첫 실증 위성으로 소개하며, 팬텀 클라우드 궤도 컴퓨팅 네트워크의 일부가 될 예정이라고 밝혔습니다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.synspective.com/jp/news/ubotica_phantomspace/",
+        "label": "synspective.com"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/phantom-space-partners-with-ubotica-and-synspective-for-ai-powered-satellite-mission-302956399.html",
+        "label": "PR Newswire"
+      }
+    ],
+    "video": {
+      "id": "roEKyMcwd8o",
+      "title": "신스펙티브·유보티카·팬텀 스페이스, 궤도 SAR AI 실증 계획"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-04": {
     "date": "2026-12-04",
     "headlines": [

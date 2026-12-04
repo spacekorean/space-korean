@@ -1,4 +1,30 @@
 {
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "headlines": [
+      {
+        "date": "2026-12-03",
+        "html": "<a href=\"https://www.synspective.com/jp/news/ubotica_phantomspace/\" target=\"_blank\" rel=\"noopener\"><strong>Synspective, Ubotica and Phantom Space plan orbital SAR AI demonstration</strong>: — Synspective Inc.</a>"
+      }
+    ],
+    "summary_html": "<strong>① Synspective, Ubotica and Phantom Space plan orbital SAR AI demonstration(Synspective Inc.)</strong> — Synspective announced on December 3, 2026, that it had signed an agreement through its US subsidiary, Synspective USA, with Ubotica and Phantom Space to demonstrate orbital AI processing of SAR observation data. According to Synspective, two Phantom Cloud demonstration satellites carrying Ubotica AI would participate alongside StriX. Synspective&#x27;s plan calls for third-generation StriX to send SAR data to Phantom Cloud for Ubotica AI analysis in orbit, with near-real-time information delivery as the objective. Orbital AI detection and assessment would guide further observations, coordinating observation, decisions and repeat observations across constellations without a ground intermediary. In its announcement that same day, Phantom Space identified this pair as its first two demonstration satellites, planned as part of its Phantom Cloud orbital computing network.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.synspective.com/jp/news/ubotica_phantomspace/",
+        "label": "synspective.com"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/phantom-space-partners-with-ubotica-and-synspective-for-ai-powered-satellite-mission-302956399.html",
+        "label": "PR Newswire"
+      }
+    ],
+    "video": {
+      "id": "DZye3k-XiU0",
+      "title": "[EN] 261205 Synspective, Ubotica and Phantom Space plan orbital SAR AI demo",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-04": {
     "date": "2026-12-04",
     "headlines": [

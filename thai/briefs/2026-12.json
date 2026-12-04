@@ -1,4 +1,30 @@
 {
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "headlines": [
+      {
+        "date": "2026-12-03",
+        "html": "<a href=\"https://www.synspective.com/jp/news/ubotica_phantomspace/\" target=\"_blank\" rel=\"noopener\"><strong>Synspective, Ubotica และ Phantom Space วางแผนสาธิต AI วิเคราะห์ SAR ในวงโคจร</strong>: — Synspective Inc.</a>"
+      }
+    ],
+    "summary_html": "<strong>① Synspective, Ubotica และ Phantom Space วางแผนสาธิต AI วิเคราะห์ SAR ในวงโคจร(Synspective Inc.)</strong> — Synspective ประกาศเมื่อ 3 ธันวาคม 2026 ว่าได้ลงนามข้อตกลงผ่าน Synspective USA บริษัทย่อยในสหรัฐฯ กับ Ubotica และ Phantom Space เพื่อร่วมสาธิตการใช้ AI ประมวลผลข้อมูลสำรวจ SAR ในวงโคจร. ตามข้อมูลของ Synspective ดาวเทียมสาธิต Phantom Cloud 2 ดวงที่จะติดตั้ง AI ของ Ubotica มีแผนเข้าร่วมกับ StriX. แผนที่ Synspective ระบุคือให้ StriX รุ่น 3 ส่งข้อมูล SAR ไปยัง Phantom Cloud เพื่อให้ AI ของ Ubotica วิเคราะห์ในวงโคจร โดยมีเป้าหมายส่งข้อมูลเกือบเรียลไทม์. ผลการตรวจจับและประเมินของ AI ในวงโคจรจะใช้ชี้นำการสำรวจเพิ่มเติม โดยประสานการสำรวจ การตัดสินใจและการสำรวจซ้ำข้ามกลุ่มดาวเทียมโดยไม่ผ่านภาคพื้นดิน. ในประกาศวันเดียวกัน Phantom Space ระบุว่าดาวเทียมคู่นี้เป็นดาวเทียมสาธิต 2 ดวงแรกของบริษัท ซึ่งมีแผนเป็นส่วนหนึ่งของเครือข่ายประมวลผลในวงโคจร Phantom Cloud.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.synspective.com/jp/news/ubotica_phantomspace/",
+        "label": "synspective.com"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/phantom-space-partners-with-ubotica-and-synspective-for-ai-powered-satellite-mission-302956399.html",
+        "label": "PR Newswire"
+      }
+    ],
+    "video": {
+      "id": "roEKyMcwd8o",
+      "title": "신스펙티브·유보티카·팬텀 스페이스, 궤도 SAR AI 실증 계획",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-04": {
     "date": "2026-12-04",
     "headlines": [
