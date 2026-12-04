@@ -1,4 +1,33 @@
 {
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "headlines": [
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://spaceblast.co.jp/news/2282/\" target=\"_blank\" rel=\"noopener\"><strong>SpaceBlast·DigitalBlast·EmotionX, FHE 궤도 실증 위한 기술 협력</strong>: — SpaceBlast, Inc.</a>"
+      },
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://cnic.cas.cn/gzdt/202612/t20261202_8319293.html\" target=\"_blank\" rel=\"noopener\"><strong>톈지윈 01·02호 고처리량 라우터 2대 기동 성공 보고</strong>: — 中国科学院计算机网络信息中心</a>"
+      }
+    ],
+    "summary_html": "<strong>① SpaceBlast·DigitalBlast·EmotionX, FHE 궤도 실증 위한 기술 협력(SpaceBlast, Inc.)</strong> — SpaceBlast는 2026년 12월 2일 DigitalBlast·EmotionX와 기술 협력을 발표하며, 데이터를 암호화한 상태로 계산하는 완전동형암호(FHE)의 궤도 실증을 목표로 제시했다. 먼저 지상 평가를 진행하고 그 결과에 따라 궤도 실증의 내용과 시기를 정할 계획이며, 열·전력·방사선 조건도 고려한다. 발표된 역할에 따르면 EmotionX는 FHE 하드웨어와 관련 기술을 제공하고, SpaceBlast는 신뢰성 기술·우주 시스템 통합·실증 총괄을 맡는다. DigitalBlast는 그룹을 총괄하고 실증 기회를 검토한다.<br><br><strong>② 톈지윈 01·02호 고처리량 라우터 2대 기동 성공 보고(中国科学院计算机网络信息中心)</strong> — 중국과학원 컴퓨터네트워크정보센터는 2026년 12월 2일 톈지윈 기술검증 01·02호 위성의 고처리량 라우터 2대가 2026년 12월 1일 전원 투입과 기동에 성공했으며 상태가 양호하다고 밝혔다. 센터에 따르면 위성 2기는 2026년 11월 29일 베이징 시간 11시 53분에 성공적으로 발사돼 예정 궤도에 진입했다. 센터는 향후 위성 간 네트워크 연결과 우주 기반 정보서비스 시스템 검증이 계획돼 있다고 설명했다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://spaceblast.co.jp/news/2282/",
+        "label": "spaceblast.co.jp"
+      },
+      {
+        "url": "https://cnic.cas.cn/gzdt/202612/t20261202_8319293.html",
+        "label": "cnic.cas.cn"
+      }
+    ],
+    "video": {
+      "id": "L-Hl8qvO0Lw",
+      "title": "FHE 궤도 실증 계획·톈지윈 라우터 2대 기동 | 2026-12-04"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-03": {
     "date": "2026-12-03",
     "headlines": [

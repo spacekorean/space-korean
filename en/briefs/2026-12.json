@@ -1,4 +1,34 @@
 {
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "headlines": [
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://spaceblast.co.jp/news/2282/\" target=\"_blank\" rel=\"noopener\"><strong>SpaceBlast, DigitalBlast and EmotionX announce cooperation toward orbital FHE demonstration</strong>: — SpaceBlast, Inc.</a>"
+      },
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://cnic.cas.cn/gzdt/202612/t20261202_8319293.html\" target=\"_blank\" rel=\"noopener\"><strong>Successful startup reported for 2 high-throughput routers aboard Tianjiyun 01 and 02</strong>: — 中国科学院计算机网络信息中心</a>"
+      }
+    ],
+    "summary_html": "<strong>① SpaceBlast, DigitalBlast and EmotionX announce cooperation toward orbital FHE demonstration(SpaceBlast, Inc.)</strong> — On December 2, 2026, SpaceBlast announced technical cooperation with DigitalBlast and EmotionX toward an orbital demonstration of fully homomorphic encryption (FHE), which allows computation while data remains encrypted. Ground evaluation will come first, with its results determining the orbital demonstration&#x27;s scope and timing; heat, power and radiation conditions will also be considered. Under the announced roles, EmotionX will provide FHE hardware and related technology, while SpaceBlast will handle reliability, space-system integration and demonstration coordination. DigitalBlast will oversee the group and consider demonstration opportunities.<br><br><strong>② Successful startup reported for 2 high-throughput routers aboard Tianjiyun 01 and 02(中国科学院计算机网络信息中心)</strong> — On December 2, 2026, the Computer Network Information Center of the Chinese Academy of Sciences reported that 2 high-throughput routers aboard Tianjiyun technology-verification satellites 01 and 02 had successfully powered on and started on December 1, 2026, and were in good condition. According to the center, the 2 satellites successfully launched on November 29, 2026, at 11:53 Beijing time and entered their intended orbits. The center says satellite networking and verification of a space-based information-service system are planned.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://spaceblast.co.jp/news/2282/",
+        "label": "spaceblast.co.jp"
+      },
+      {
+        "url": "https://cnic.cas.cn/gzdt/202612/t20261202_8319293.html",
+        "label": "cnic.cas.cn"
+      }
+    ],
+    "video": {
+      "id": "jZnPZ433JJc",
+      "title": "[EN] 261204 FHE orbital test plans; 2 Tianjiyun routers start up | 2026-12-04",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-03": {
     "date": "2026-12-03",
     "headlines": [
