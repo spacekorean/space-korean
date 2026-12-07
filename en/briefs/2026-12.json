@@ -1,4 +1,41 @@
 {
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "headlines": [
+      {
+        "date": "2026-12-07",
+        "html": "<a href=\"https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a\" target=\"_blank\" rel=\"noopener\"><strong>Blue Origin raises over $10 billion in first external round, plans launch and constellation development</strong>: — Blue Origin</a>"
+      },
+      {
+        "date": "2026-12-07",
+        "html": "<a href=\"https://news.engin.umich.edu/2026/12/why-space-data-centers-cant-fuel-the-ai-boom/\" target=\"_blank\" rel=\"noopener\"><strong>Michigan researcher assesses orbital AI training delays, estimates about 30 GW under assumptions</strong>: — Michigan Engineering News</a>"
+      },
+      {
+        "date": "2026-12-07",
+        "html": "<a href=\"https://www.yna.co.kr/view/AKR20261207030500003\" target=\"_blank\" rel=\"noopener\"><strong>Hanwha plans space AI data-analysis concept at K-DEX 2026</strong>: — 연합뉴스</a>"
+      }
+    ],
+    "summary_html": "<strong>① Blue Origin raises over $10 billion in first external round, plans launch and constellation development(Blue Origin)</strong> — On December 7, 2026, Blue Origin announced that its first external financing, an oversubscribed Series A round for the company, had raised more than $10 billion. The company plans to use the funds to accelerate progress toward more frequent New Glenn launches and the manufacture and deployment of its TeraWave and Project Sunrise constellations. In a report dated December 7, Stock Analysis described TeraWave as a planned satellite internet service and Project Sunrise as a proposed system of orbital data centers. The material does not establish the financing&#x27;s exact closing date, the proposals&#x27; original announcement dates or their implementation schedules.<br><br><strong>② Michigan researcher assesses orbital AI training delays, estimates about 30 GW under assumptions(Michigan Engineering News)</strong> — University of Michigan Engineering published an interview with its researcher Nate Bleier on December 7, 2026. Bleier explains that advanced AI training requires repeated communication readjustments between computers and assesses that making those adjustments on satellites would slow training to an unacceptable degree. Assuming optimistic launch-capacity projections and generous operating or reuse lifetimes for space data centers, he estimates total electrical power that Earth&#x27;s orbits could sustainably support for computing at about 30 GW. December 7 is the interview&#x27;s publication date; the material does not establish when the underlying analysis and model were completed.<br><br><strong>③ Hanwha plans space AI data-analysis concept at K-DEX 2026(연합뉴스)</strong> — According to Yonhap, Hanwha Aerospace and Hanwha Systems announced on December 7, 2026 that they planned to participate in K-DEX 2026 at KINTEX in Goyang, South Korea, from December 8 to December 11, 2026. Hanwha&#x27;s exhibition blueprint includes analyzing observation-satellite data in a space AI data center. The exhibition schedule uses local calendar dates; the material does not establish an implementation date for the concept.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+        "label": "blueorigin.com"
+      },
+      {
+        "url": "https://news.engin.umich.edu/2026/12/why-space-data-centers-cant-fuel-the-ai-boom/",
+        "label": "engin.umich.edu"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20261207030500003",
+        "label": "연합뉴스"
+      },
+      {
+        "url": "https://stockanalysis.com/news/blue-origin-raises-10b-first-outside-round/",
+        "label": "stockanalysis.com"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-07": {
     "date": "2026-12-07",
     "headlines": [

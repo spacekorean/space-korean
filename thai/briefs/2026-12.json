@@ -1,4 +1,46 @@
 {
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "headlines": [
+      {
+        "date": "2026-12-07",
+        "html": "<a href=\"https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a\" target=\"_blank\" rel=\"noopener\"><strong>Blue Origin ระดมทุนภายนอกรอบแรกกว่า $10 พันล้าน วางแผนเร่งปล่อยจรวดและพัฒนากลุ่มดาวเทียม</strong>: — Blue Origin</a>"
+      },
+      {
+        "date": "2026-12-07",
+        "html": "<a href=\"https://news.engin.umich.edu/2026/12/why-space-data-centers-cant-fuel-the-ai-boom/\" target=\"_blank\" rel=\"noopener\"><strong>นักวิจัย Michigan Engineering ประเมินการฝึก AI ในวงโคจรล่าช้าและไฟฟ้าราว 30 GW ภายใต้สมมติฐาน</strong>: — Michigan Engineering News</a>"
+      },
+      {
+        "date": "2026-12-07",
+        "html": "<a href=\"https://www.yna.co.kr/view/AKR20261207030500003\" target=\"_blank\" rel=\"noopener\"><strong>Hanwha เตรียมเสนอแนวคิดวิเคราะห์ข้อมูลด้วย AI ในอวกาศที่ K-DEX 2026</strong>: — 연합뉴스</a>"
+      }
+    ],
+    "summary_html": "<strong>① Blue Origin ระดมทุนภายนอกรอบแรกกว่า $10 พันล้าน วางแผนเร่งปล่อยจรวดและพัฒนากลุ่มดาวเทียม(Blue Origin)</strong> — เมื่อ 7 ธันวาคม 2026 Blue Origin ประกาศว่าการระดมทุนภายนอกครั้งแรกของบริษัทในรอบ Series A ได้เงินกว่า $10 พันล้าน โดยมีความต้องการลงทุนเกินวงเงินที่เปิดรับ. บริษัทมีแผนใช้เงินเร่งเพิ่มความถี่การปล่อย New Glenn รวมถึงการผลิตและนำกลุ่มดาวเทียม TeraWave กับ Project Sunrise ขึ้นประจำการ. รายงานวันที่ 7 ธันวาคมของ Stock Analysis อธิบายว่า TeraWave เป็นแผนบริการอินเทอร์เน็ตดาวเทียม ส่วน Project Sunrise เป็นข้อเสนอระบบศูนย์ข้อมูลในวงโคจร. เอกสารไม่ได้ระบุวันปิดการระดมทุนที่แน่นอน วันประกาศข้อเสนอทั้งสองเป็นครั้งแรก หรือกำหนดดำเนินการ.<br><br><strong>② นักวิจัย Michigan Engineering ประเมินการฝึก AI ในวงโคจรล่าช้าและไฟฟ้าราว 30 GW ภายใต้สมมติฐาน(Michigan Engineering News)</strong> — University of Michigan Engineering เผยแพร่บทสัมภาษณ์ Nate Bleier นักวิจัยของสถาบันเมื่อ 7 ธันวาคม 2026. Bleier อธิบายว่าการฝึก AI ขั้นสูงต้องปรับการสื่อสารระหว่างคอมพิวเตอร์ซ้ำ ๆ และประเมินว่าการปรับเช่นนี้บนดาวเทียมจะทำให้การฝึกช้าจนยอมรับไม่ได้. ภายใต้สมมติฐานเชิงบวกด้านขีดความสามารถการปล่อย และอายุการใช้งานหรือการนำศูนย์ข้อมูลอวกาศกลับมาใช้ซ้ำที่ยาวนาน เขาประเมินกำลังไฟฟ้ารวมสำหรับการประมวลผลที่วงโคจรโลกจะรองรับได้อย่างต่อเนื่องไว้ราว 30 GW. วันที่ 7 ธันวาคมเป็นวันเผยแพร่บทสัมภาษณ์ โดยเอกสารไม่ได้ระบุวันที่จัดทำการวิเคราะห์และแบบจำลองเสร็จ.<br><br><strong>③ Hanwha เตรียมเสนอแนวคิดวิเคราะห์ข้อมูลด้วย AI ในอวกาศที่ K-DEX 2026(연합뉴스)</strong> — ตามรายงานของ Yonhap บริษัท Hanwha Aerospace และ Hanwha Systems ประกาศเมื่อ 7 ธันวาคม 2026 ว่ามีแผนเข้าร่วม K-DEX 2026 ที่ KINTEX ใน Goyang, South Korea ระหว่าง 8–11 ธันวาคม 2026. แนวคิดจัดแสดงของ Hanwha รวมถึงการวิเคราะห์ข้อมูลจากดาวเทียมสังเกตการณ์ในศูนย์ข้อมูล AI อวกาศ. กำหนดการแสดงใช้วันที่ท้องถิ่นของสถานที่จัดงาน โดยเอกสารไม่ได้ระบุวันที่จะนำแนวคิดนี้ไปดำเนินการ.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+        "label": "blueorigin.com"
+      },
+      {
+        "url": "https://news.engin.umich.edu/2026/12/why-space-data-centers-cant-fuel-the-ai-boom/",
+        "label": "engin.umich.edu"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20261207030500003",
+        "label": "연합뉴스"
+      },
+      {
+        "url": "https://stockanalysis.com/news/blue-origin-raises-10b-first-outside-round/",
+        "label": "stockanalysis.com"
+      }
+    ],
+    "video": {
+      "id": "e_8YNirBO80",
+      "title": "블루오리진 100억 달러 초과 조달·궤도 AI 연구·한화 전시 구상",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-07": {
     "date": "2026-12-07",
     "headlines": [
