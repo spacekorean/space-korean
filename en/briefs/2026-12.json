@@ -1,4 +1,62 @@
 {
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "headlines": [
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://lonestar.space/media\" target=\"_blank\" rel=\"noopener\"><strong>Lonestar selected for Florida&#x27;s orbital government-data storage pilot</strong>: — Lonestar Data Holdings, Inc.</a>"
+      },
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202175.pdf\" target=\"_blank\" rel=\"noopener\"><strong>Adaspace reports orbital token decoding and reconstructed HD video downlink</strong>: — Adaspace Technology Co., Ltd., via HKEXnews</a>"
+      },
+      {
+        "date": "2026-12-04",
+        "html": "<a href=\"https://www.taibo.cn/newsflashes/33451345\" target=\"_blank\" rel=\"noopener\"><strong>Xingji Yuandian and Xinglian Tianshu sign hosting-intent agreement for orbital trial</strong>: — 泰伯网</a>"
+      },
+      {
+        "date": "2026-12-03",
+        "html": "<a href=\"https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal\" target=\"_blank\" rel=\"noopener\"><strong>Amazon and Blue Origin announce 120 additional New Glenn launches for Leo</strong>: — Amazon</a>"
+      }
+    ],
+    "summary_html": "<strong>① Lonestar selected for Florida&#x27;s orbital government-data storage pilot(Lonestar Data Holdings, Inc.)</strong> — In an announcement dated December 2, 2026, Lonestar said Space Florida had selected it to deliver an orbital data-storage pilot for the State of Florida. WFTV reported the selection on December 3, describing planned tests of protecting, preserving and recovering selected government information using space-based infrastructure, plus storing and retrieving managed encryption keys. The exact selection date, testing date and any separate announcement date for the testing scope remain unknown.<br><br><strong>② Adaspace reports orbital token decoding and reconstructed HD video downlink(Adaspace Technology Co., Ltd., via HKEXnews)</strong> — In a filing dated December 2, 2026, in Hong Kong, Adaspace reported completing a joint AI Flow test with China Telecom&#x27;s TeleAI on a computing satellite of the Star-Compute Project. IT之家&#x27;s December 3 report dated the company announcement to December 3. According to Adaspace, a ground sender uploaded a token stream, onboard computing decoded it in orbit, and reconstructed HD video was distributed to receiving nodes through downlinks. The company reported approximately 40:1 compression for 1080P video and real-time, stable HD transmission under extreme-link conditions with bandwidth below 100 kbps. It said task safety review, task upload, onboard inference and result downlink finished within 1 orbital period; the experiment&#x27;s execution date remains unknown.<br><br><strong>③ Xingji Yuandian and Xinglian Tianshu sign hosting-intent agreement for orbital trial(泰伯网)</strong> — A December 4, 2026, report by 泰伯网, credited to Xingji Yuandian, said Xingji Yuandian and Xinglian Tianshu had recently signed a payload-hosting intent agreement. Under the agreement, Xinglian Tianshu&#x27;s space-based communications-and-computing solution is planned for inclusion in a hosting-validation program, with in-orbit testing on Xingji Yuandian&#x27;s space-computing satellite platform. The exact signing date, any separate announcement date and the scheduled orbital-test date remain unknown. <strong>④ Amazon and Blue Origin announce 120 additional New Glenn launches for Leo(Amazon)</strong> — Amazon and Blue Origin announced a contract for 120 additional New Glenn launches for the Amazon Leo communications constellation on December 3, 2026. The companies say launches are planned to begin in 2029, with the contract securing deployment capacity for more than 5,000 next-generation Amazon Leo communications satellites. Amazon says the agreement also commits to dedicated launch and manufacturing infrastructure for Amazon Leo. December 3 is the announcement date; the contract-signing date and infrastructure construction or commissioning dates remain unknown.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://lonestar.space/media",
+        "label": "lonestar.space"
+      },
+      {
+        "url": "https://www.wftv.com/news/local/florida-will-back-up-state-data-space/KAGQMD4TQRHNXMBYK7SARH3TZE/?outputType=amp",
+        "label": "wftv.com"
+      },
+      {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202175.pdf",
+        "label": "www1.hkexnews.hk"
+      },
+      {
+        "url": "https://www.ithome.com/1/036/617.htm",
+        "label": "ithome.com"
+      },
+      {
+        "url": "https://www.taibo.cn/newsflashes/33451345",
+        "label": "taibo.cn"
+      },
+      {
+        "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+        "label": "aboutamazon.com"
+      },
+      {
+        "url": "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches",
+        "label": "blueorigin.com"
+      }
+    ],
+    "video": {
+      "id": "_XpD0OGGjcA",
+      "title": "[EN] 261207 December 7, 2026 | Florida's Orbital Data Pilot & Amazon's 120 Extra Launches",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-05": {
     "date": "2026-12-05",
     "headlines": [

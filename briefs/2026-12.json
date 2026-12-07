@@ -1,4 +1,61 @@
 {
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "headlines": [
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://lonestar.space/media\" target=\"_blank\" rel=\"noopener\"><strong>론스타, 플로리다 주정부 데이터 궤도 저장 시범사업 선정</strong>: — Lonestar Data Holdings, Inc.</a>"
+      },
+      {
+        "date": "2026-12-02",
+        "html": "<a href=\"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202175.pdf\" target=\"_blank\" rel=\"noopener\"><strong>ADA 스페이스, 궤도 토큰 해독·복원 HD 영상 하향 전송 시험 보고</strong>: — Adaspace Technology Co., Ltd., via HKEXnews</a>"
+      },
+      {
+        "date": "2026-12-04",
+        "html": "<a href=\"https://www.taibo.cn/newsflashes/33451345\" target=\"_blank\" rel=\"noopener\"><strong>싱지위안뎬·싱롄톈수, 통신·컴퓨팅 궤도 시험 위한 탑재 의향 협약</strong>: — 泰伯网</a>"
+      },
+      {
+        "date": "2026-12-03",
+        "html": "<a href=\"https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal\" target=\"_blank\" rel=\"noopener\"><strong>아마존·블루오리진, 리오용 뉴글렌 추가 발사 120회 계약 발표</strong>: — Amazon</a>"
+      }
+    ],
+    "summary_html": "<strong>① 론스타, 플로리다 주정부 데이터 궤도 저장 시범사업 선정(Lonestar Data Holdings, Inc.)</strong> — Lonestar는 2026년 12월 2일자 발표에서 Space Florida가 플로리다 주정부 데이터의 궤도 저장 시범사업 수행사로 자사를 선정했다고 밝혔다. WFTV는 12월 3일 이 선정을 보도하며, 시범사업이 우주 기반 시설을 이용한 선별 정부 정보의 보호·보존·복구와 관리형 암호화 키의 저장·회수를 시험할 계획이라고 전했다. 정확한 선정일과 시험일, 시험 범위를 별도로 발표한 날짜는 확인되지 않았다.<br><br><strong>② ADA 스페이스, 궤도 토큰 해독·복원 HD 영상 하향 전송 시험 보고(Adaspace Technology Co., Ltd., via HKEXnews)</strong> — Adaspace는 홍콩 날짜가 2026년 12월 2일로 표기된 공시에서 China Telecom의 TeleAI와 싱쑤안 계획(Star-Compute Project)의 연산 위성으로 AI Flow 공동 시험을 마쳤다고 밝혔다. IT之家의 12월 3일 보도는 회사 발표일을 12월 3일로 전했다. 회사 설명에 따르면 지상 송신자가 토큰 스트림을 올리고 위성 연산 장치가 궤도에서 해독한 뒤, 복원한 HD 영상을 하향 링크로 수신 노드에 배포했다. 회사는 1080P 영상에서 약 40:1 압축률과 대역폭 100 kbps 미만의 극단적 링크 조건에서 실시간으로 안정적인 HD 영상 전송을 보고했다. 임무 안전 검토·임무 업로드·위성 내 추론·결과 하향 전송은 1회 공전 주기 안에 완료했다고 설명했으며, 실제 시험일은 확인되지 않았다.<br><br><strong>③ 싱지위안뎬·싱롄톈수, 통신·컴퓨팅 궤도 시험 위한 탑재 의향 협약(泰伯网)</strong> — 泰伯网은 싱지위안뎬(星际原点)을 출처로 한 2026년 12월 4일 보도에서 싱지위안뎬과 싱롄톈수(星联天枢)가 최근 탑재 의향 협약에 서명했다고 전했다. 협약에 따라 싱롄톈수의 우주 기반 통신·컴퓨팅 솔루션을 탑재 검증 계획에 포함해 싱지위안뎬의 우주 컴퓨팅 위성 플랫폼에서 궤도 시험을 진행할 계획이다. 정확한 서명일과 별도 발표일, 궤도 시험 예정일은 확인되지 않았다. <strong>④ 아마존·블루오리진, 리오용 뉴글렌 추가 발사 120회 계약 발표(Amazon)</strong> — Amazon과 Blue Origin은 2026년 12월 3일 통신 컨스텔레이션 Amazon Leo를 위한 New Glenn 추가 발사 120회 계약을 발표했다. 양사에 따르면 추가 발사는 2029년 시작할 계획이며, 차세대 Amazon Leo 통신위성 5,000기 초과를 배치할 능력을 확보한 계약이다. Amazon은 계약에 Amazon Leo 전용 발사 인프라와 제조 인프라 제공 약정도 포함된다고 밝혔다. 12월 3일은 발표일이며, 계약 서명일과 해당 시설의 건설·가동일은 확인되지 않았다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://lonestar.space/media",
+        "label": "lonestar.space"
+      },
+      {
+        "url": "https://www.wftv.com/news/local/florida-will-back-up-state-data-space/KAGQMD4TQRHNXMBYK7SARH3TZE/?outputType=amp",
+        "label": "wftv.com"
+      },
+      {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202175.pdf",
+        "label": "www1.hkexnews.hk"
+      },
+      {
+        "url": "https://www.ithome.com/1/036/617.htm",
+        "label": "ithome.com"
+      },
+      {
+        "url": "https://www.taibo.cn/newsflashes/33451345",
+        "label": "taibo.cn"
+      },
+      {
+        "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+        "label": "aboutamazon.com"
+      },
+      {
+        "url": "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches",
+        "label": "blueorigin.com"
+      }
+    ],
+    "video": {
+      "id": "tEKRuR7U5uY",
+      "title": "플로리다 궤도 저장 시범사업·아마존 추가 발사 120회"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-05": {
     "date": "2026-12-05",
     "headlines": [
