@@ -1,4 +1,29 @@
 {
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "headlines": [
+      {
+        "date": "2026-12-07",
+        "html": "<a href=\"https://www.cenr.com.cn/cyjj/dz/2026/12/07/237931.html\" target=\"_blank\" rel=\"noopener\"><strong>Suihong Huachuang forms computing alliance with 11 organizations; Hongxin plans constellation exploration</strong>: — 中国企业报道</a>"
+      },
+      {
+        "date": "2026-12-07",
+        "html": "<a href=\"https://kw.beijing.gov.cn/zwgk/tzgg/202612/t20261207_4974303.html\" target=\"_blank\" rel=\"noopener\"><strong>Beijing posts proposed computing-constellation research selections; public notice December 7–11</strong>: — 北京市科学技术委员会、中关村科技园区管理委员会</a>"
+      }
+    ],
+    "summary_html": "<strong>① Suihong Huachuang forms computing alliance with 11 organizations; Hongxin plans constellation exploration(中国企业报道)</strong> — Securities Daily reported on December 7, 2026, that Hongxin Electronics subsidiary Suihong Huachuang launched the Integrated Space-Air-Ground Computing Network Industry Alliance (空天地一体化算力网产业联盟) with 11 industry, university and research organizations at the 2026 Gansu (Qingyang) Digital Industry Development Conference in Qingyang on December 6. Li Qiang described Tianwei Technology’s existing network filing as covering 108 low-Earth-orbit satellites. He said Hongxin plans to use that filing as the basis for exploring development paths for flexible space-computing satellites and a constellation, and assessing large-scale networking over the longer term.<br><br><strong>② Beijing posts proposed computing-constellation research selections; public notice December 7–11(北京市科学技术委员会、中关村科技园区管理委员会)</strong> — On December 7, 2026, the Beijing Municipal Science and Technology Commission and Administrative Commission of Zhongguancun Science Park published proposed research-project selections in the Computing Constellation Technology Innovation direction (算力星座技术创新) of the 2026 Intelligent Manufacturing and Robotics Technology Innovation program (智能制造与机器人技术创新). The notice directs readers to the science and technology plan management platform for the project list. The public-notice period runs from December 7 to December 11, 2026, with written objections to be submitted by email during that period.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.cenr.com.cn/cyjj/dz/2026/12/07/237931.html",
+        "label": "cenr.com.cn"
+      },
+      {
+        "url": "https://kw.beijing.gov.cn/zwgk/tzgg/202612/t20261207_4974303.html",
+        "label": "kw.beijing.gov.cn"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-08": {
     "date": "2026-12-08",
     "headlines": [
