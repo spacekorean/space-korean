@@ -1,4 +1,33 @@
 {
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "headlines": [
+      {
+        "date": "2026-12-09",
+        "html": "<a href=\"https://live.euronext.com/en/financial-news/french-startup-alatyr-targets-first-data-centre-space-2030\" target=\"_blank\" rel=\"noopener\"><strong>Alatyr targets a 1–5 MW commercial orbital data centre by late 2030</strong>: — Reuters, syndicated by Euronext</a>"
+      },
+      {
+        "date": "2026-12-09",
+        "html": "<a href=\"https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793002&amp;pWiseMinistry=ministryNews&amp;repCode=B00026&amp;repCodeType=%EC%A0%95%EB%B6%80%EB%B6%98\" target=\"_blank\" rel=\"noopener\"><strong>Second Space Center site finalized in Bongnae-myeon, Goheung-gun; completion targeted by 2034</strong>: — 우주항공청, 대한민국 정책브리핑 전재</a>"
+      }
+    ],
+    "summary_html": "<strong>① Alatyr targets a 1–5 MW commercial orbital data centre by late 2030(Reuters, syndicated by Euronext)</strong> — According to Reuters&#x27; December 8, 2026 report, Alatyr CEO Emeric Lhomme targets deployment of a 1–5 MW commercial orbital data centre by late 2030. Preceding milestones are a planned software partner programme launch in 2027 and an in-orbit test satellite launch in 2028.<br><br><strong>② Second Space Center site finalized in Bongnae-myeon, Goheung-gun; completion targeted by 2034(우주항공청, 대한민국 정책브리핑 전재)</strong> — The Korea AeroSpace Administration (KASA) announced that South Korea&#x27;s National Space Council finalized Bongnae-myeon, Goheung-gun as the Second Space Center&#x27;s site on December 9, 2026. Plans announced by KASA that day call for completion by 2034 of a comprehensive launch site supporting reusable next-generation launch vehicles, plus medium, large and small launch vehicles. The national space transport strategy targets capacity for 20 launches per year by the mid-2030s.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://live.euronext.com/en/financial-news/french-startup-alatyr-targets-first-data-centre-space-2030",
+        "label": "live.euronext.com"
+      },
+      {
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793002&pWiseMinistry=ministryNews&repCode=B00026&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%98",
+        "label": "korea.kr"
+      },
+      {
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793001&pWiseMinistry=ministryNews&repCode=B00026&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%98",
+        "label": "korea.kr"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-09": {
     "date": "2026-12-09",
     "headlines": [

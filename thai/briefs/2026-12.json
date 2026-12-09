@@ -1,4 +1,38 @@
 {
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "headlines": [
+      {
+        "date": "2026-12-09",
+        "html": "<a href=\"https://live.euronext.com/en/financial-news/french-startup-alatyr-targets-first-data-centre-space-2030\" target=\"_blank\" rel=\"noopener\"><strong>Alatyr ตั้งเป้าศูนย์ข้อมูลเชิงพาณิชย์ในวงโคจรขนาด 1–5 MW ภายในปลายปี 2030</strong>: — Reuters, syndicated by Euronext</a>"
+      },
+      {
+        "date": "2026-12-09",
+        "html": "<a href=\"https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793002&amp;pWiseMinistry=ministryNews&amp;repCode=B00026&amp;repCodeType=%EC%A0%95%EB%B6%80%EB%B6%98\" target=\"_blank\" rel=\"noopener\"><strong>สรุปที่ตั้งศูนย์อวกาศแห่งที่ 2 ที่ Bongnae-myeon, Goheung-gun ตั้งเป้าสร้างเสร็จภายในปี 2034</strong>: — 우주항공청, 대한민국 정책브리핑 전재</a>"
+      }
+    ],
+    "summary_html": "<strong>① Alatyr ตั้งเป้าศูนย์ข้อมูลเชิงพาณิชย์ในวงโคจรขนาด 1–5 MW ภายในปลายปี 2030(Reuters, syndicated by Euronext)</strong> — ตามรายงาน Reuters วันที่ 8 ธันวาคม 2026 Emeric Lhomme ซีอีโอ Alatyr ตั้งเป้าจัดตั้งศูนย์ข้อมูลเชิงพาณิชย์ในวงโคจรขนาด 1–5 MW ภายในปลายปี 2030. ขั้นตอนก่อนหน้านั้นคือแผนเปิดโครงการพันธมิตรซอฟต์แวร์ในปี 2027 และส่งดาวเทียมทดสอบในวงโคจรในปี 2028.<br><br><strong>② สรุปที่ตั้งศูนย์อวกาศแห่งที่ 2 ที่ Bongnae-myeon, Goheung-gun ตั้งเป้าสร้างเสร็จภายในปี 2034(우주항공청, 대한민국 정책브리핑 전재)</strong> — สำนักงานอวกาศและการบินเกาหลีใต้ (KASA) ประกาศว่าคณะกรรมการอวกาศแห่งชาติเกาหลีใต้มีมติขั้นสุดท้ายเมื่อวันที่ 9 ธันวาคม 2026 เลือกพื้นที่ Bongnae-myeon, Goheung-gun เป็นที่ตั้งศูนย์อวกาศแห่งที่ 2. แผนที่ KASA ประกาศในวันเดียวกันกำหนดเป้าหมายสร้างฐานปล่อยครบวงจรให้เสร็จภายในปี 2034 เพื่อรองรับจรวดรุ่นใหม่ที่ใช้ซ้ำได้ รวมถึงจรวดขนาดกลาง ใหญ่ และเล็ก. ยุทธศาสตร์ขนส่งอวกาศระดับชาติตั้งเป้าขีดความสามารถปล่อยปีละ 20 ครั้งภายในช่วงกลางทศวรรษ 2030.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://live.euronext.com/en/financial-news/french-startup-alatyr-targets-first-data-centre-space-2030",
+        "label": "live.euronext.com"
+      },
+      {
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793002&pWiseMinistry=ministryNews&repCode=B00026&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%98",
+        "label": "korea.kr"
+      },
+      {
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793001&pWiseMinistry=ministryNews&repCode=B00026&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%98",
+        "label": "korea.kr"
+      }
+    ],
+    "video": {
+      "id": "0aM0pykH9G8",
+      "title": "Alatyr 궤도 데이터센터 계획 | 한국 제2우주센터 부지 확정",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-09": {
     "date": "2026-12-09",
     "headlines": [
