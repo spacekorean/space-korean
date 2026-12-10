@@ -1,4 +1,29 @@
 {
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "headlines": [
+      {
+        "date": "2026-12-09",
+        "html": "<a href=\"https://www.spacechina.com/n25/n2014789/n2014804/c4779155/content.html\" target=\"_blank\" rel=\"noopener\"><strong>Lingjing’s initial 9-satellite plan: 2027 launch and network target</strong>: — 中国航天科技集团有限公司 (CASC)</a>"
+      }
+    ],
+    "summary_html": "<strong>① Lingjing’s initial 9-satellite plan: 2027 launch and network target(中国航天科技集团有限公司 (CASC))</strong> — China News Service reported that China Siwei and partner organizations disclosed progress on Lingjing’s initial nine-satellite project on December 8, 2026, in Zhuhai, China, at the Lingjing space-AI conference organized by China Aerospace Science and Technology Corporation (CASC) during Airshow China. CASC’s December 9 report describes three cooperative groups of three satellites, while Tide News reported that day a 2027 target to launch and network the first nine. CASC identified XingPU, which it developed and presented on December 8, as an intelligent satellite electronic-information system; Tide News describes its capability to receive uploaded AI models and run them onboard satellites. China News Service describes planned space–ground AI infrastructure incorporating intelligent remote sensing: satellite payloads, onboard computing and ground resources would share a unified network architecture, supporting coordinated task execution and flexible migration across nodes. CASC’s December 9 report sets out follow-up plans with partners for integrated system testing, in-orbit verification and real business applications, with execution dates unspecified.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.spacechina.com/n25/n2014789/n2014804/c4779155/content.html",
+        "label": "spacechina.com"
+      },
+      {
+        "url": "https://tidenews.com.cn/news.html?id=3636742",
+        "label": "tidenews.com.cn"
+      },
+      {
+        "url": "https://www.chinanews.com/gn/2026/12-08/10745181.shtml",
+        "label": "chinanews.com"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-10": {
     "date": "2026-12-10",
     "headlines": [

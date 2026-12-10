@@ -1,4 +1,33 @@
 {
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "headlines": [
+      {
+        "date": "2026-12-09",
+        "html": "<a href=\"https://www.spacechina.com/n25/n2014789/n2014804/c4779155/content.html\" target=\"_blank\" rel=\"noopener\"><strong>링징 컨스텔레이션 초기 위성 9기 계획…2027년 발사·망 구축 목표</strong>: — 中国航天科技集团有限公司 (CASC)</a>"
+      }
+    ],
+    "summary_html": "<strong>① 링징 컨스텔레이션 초기 위성 9기 계획…2027년 발사·망 구축 목표(中国航天科技集团有限公司 (CASC))</strong> — 중국신문사는 중국쓰웨이와 여러 기관이 2026년 12월 8일 중국 주하이의 중국에어쇼 기간 중국항천과학기술집단(CASC)이 주최한 링징 우주 AI 회의에서 링징 컨스텔레이션의 초기 위성 9기 사업 진행 상황을 공개했다고 보도했다. CASC의 12월 9일 발표는 위성 3기씩 협력하는 3개 그룹 구성을 제시했으며, 차오뉴스의 같은 날 보도에 따르면 첫 9기의 발사·망 구축 목표는 2027년이다. CASC는 자체 개발해 12월 8일 선보인 싱PU를 지능형 위성 전자정보 시스템으로 소개했고, 차오뉴스는 AI 모델을 위성에 올려 탑재 상태에서 실행할 수 있다고 설명했다. 중국신문사가 전한 구상은 지능형 원격탐사를 포함하는 우주·지상 AI 인프라로, 위성 탑재체·탑재 연산·지상 자원을 하나의 네트워크 구조에 통합해 여러 노드의 작업 공동 수행과 유연한 작업 이동을 지원하는 것이다. CASC는 12월 9일 발표에서 파트너들과 시스템 통합 시험, 궤도 검증, 실제 사업 적용을 후속으로 추진할 계획이라고 밝혔으며, 구체적인 실행 날짜는 제시되지 않았다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.spacechina.com/n25/n2014789/n2014804/c4779155/content.html",
+        "label": "spacechina.com"
+      },
+      {
+        "url": "https://tidenews.com.cn/news.html?id=3636742",
+        "label": "tidenews.com.cn"
+      },
+      {
+        "url": "https://www.chinanews.com/gn/2026/12-08/10745181.shtml",
+        "label": "chinanews.com"
+      }
+    ],
+    "video": {
+      "id": "QO42q29xDtY",
+      "title": "링징 위성 9기, 2027년 발사·망 구축 목표 | 2026.12.11"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-10": {
     "date": "2026-12-10",
     "headlines": [
