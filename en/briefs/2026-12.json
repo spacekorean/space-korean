@@ -1,4 +1,29 @@
 {
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "headlines": [
+      {
+        "date": "2026-12-12",
+        "html": "<a href=\"https://news.dayoo.com/finance/202612/12/171077_55033195.htm\" target=\"_blank\" rel=\"noopener\"><strong>Yusuan Xinghe plans 24-satellite space-computing infrastructure within 2 years</strong>: — Guangzhou Daily / Dayoo</a>"
+      },
+      {
+        "date": "2026-12-12",
+        "html": "<a href=\"https://news.mydrivers.com/1/1172/1172851.htm\" target=\"_blank\" rel=\"noopener\"><strong>2027 AI and Space Computing Challenge launches with traffic, marine and forest topics</strong>: — 快科技 / MyDrivers</a>"
+      }
+    ],
+    "summary_html": "<strong>① Yusuan Xinghe plans 24-satellite space-computing infrastructure within 2 years(Guangzhou Daily / Dayoo)</strong> — Guangzhou Daily reported on December 12, 2026 that Yusuan Xinghe CEO Wang Kai said two computing satellites were in orbit. The company plans grouped launches to complete space-computing infrastructure totaling 24 satellites within 2 years. Wang described a packaged industry-service model that processes Earth-observation data near its source in space and delivers results to ground through token services. His example was soybean acreage and weather-dependent yield estimates for financial institutions.<br><br><strong>② 2027 AI and Space Computing Challenge launches with traffic, marine and forest topics(快科技 / MyDrivers)</strong> — MyDrivers reported on December 12, 2026 that Zhejiang Lab’s Wang Jian and the International Telecommunication Union’s (ITU) Frederic Werner launched the 2027 AI and Space Computing Challenge during the International Artificial Intelligence Open Innovation Conference (AIOI), held in Hangzhou, China, on December 10–11, 2026. Werner announced three Space AI topics: urban traffic governance, marine ecological protection and forest protection. The outlet reported that the first edition attracted 258 teams from 36 countries and regions. The series began in December 2025, jointly initiated by ITU, Zhejiang Lab and the China Academy of Information and Communications Technology.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://news.dayoo.com/finance/202612/12/171077_55033195.htm",
+        "label": "dayoo.com"
+      },
+      {
+        "url": "https://news.mydrivers.com/1/1172/1172851.htm",
+        "label": "mydrivers.com"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-11": {
     "date": "2026-12-11",
     "headlines": [

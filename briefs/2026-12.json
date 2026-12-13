@@ -1,4 +1,29 @@
 {
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "headlines": [
+      {
+        "date": "2026-12-12",
+        "html": "<a href=\"https://news.dayoo.com/finance/202612/12/171077_55033195.htm\" target=\"_blank\" rel=\"noopener\"><strong>위쑤안싱허, 2년 내 위성 총 24기 우주컴퓨팅 기반 구축 계획</strong>: — Guangzhou Daily / Dayoo</a>"
+      },
+      {
+        "date": "2026-12-12",
+        "html": "<a href=\"https://news.mydrivers.com/1/1172/1172851.htm\" target=\"_blank\" rel=\"noopener\"><strong>2027 AI·우주컴퓨팅 챌린지 출범…교통·해양·산림 과제 발표</strong>: — 快科技 / MyDrivers</a>"
+      }
+    ],
+    "summary_html": "<strong>① 위쑤안싱허, 2년 내 위성 총 24기 우주컴퓨팅 기반 구축 계획(Guangzhou Daily / Dayoo)</strong> — 광저우일보의 2026년 12월 12일 보도에 따르면 위쑤안싱허의 왕카이 CEO는 컴퓨팅 위성 2기가 궤도에 있다고 밝혔다. 회사는 위성을 나눠 발사해 총 24기로 구성된 우주컴퓨팅 기반을 2년 내 완성할 계획이다. 왕카이가 설명한 산업용 패키지 서비스 모델은 지구관측 데이터를 발생 지점과 가까운 우주에서 처리하고 결과를 토큰 서비스로 지상에 제공한다. 그는 금융기관을 위한 대두 재배면적과 날씨에 따른 수확량 추정을 사례로 들었다.<br><br><strong>② 2027 AI·우주컴퓨팅 챌린지 출범…교통·해양·산림 과제 발표(快科技 / MyDrivers)</strong> — 마이드라이버스의 2026년 12월 12일 보도에 따르면, 12월 10일부터 11일까지 중국 항저우에서 열린 국제 AI 개방혁신회의(AIOI) 중 즈장연구소의 왕젠과 국제전기통신연합(ITU)의 프레데릭 베르너가 2027 AI·우주컴퓨팅 챌린지를 출범시켰다. 베르너는 우주 AI를 활용한 도시 교통 관리, 해양 생태 보호, 산림 보호의 3개 과제를 발표했다. 매체에 따르면 첫 대회에는 36개 국가와 지역의 258개 팀이 참가했다. 이 대회는 2025년 12월 ITU·즈장연구소·중국정보통신연구원이 공동으로 시작했다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://news.dayoo.com/finance/202612/12/171077_55033195.htm",
+        "label": "dayoo.com"
+      },
+      {
+        "url": "https://news.mydrivers.com/1/1172/1172851.htm",
+        "label": "mydrivers.com"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-11": {
     "date": "2026-12-11",
     "headlines": [

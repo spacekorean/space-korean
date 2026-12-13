@@ -1,4 +1,29 @@
 {
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "headlines": [
+      {
+        "date": "2026-12-12",
+        "html": "<a href=\"https://news.dayoo.com/finance/202612/12/171077_55033195.htm\" target=\"_blank\" rel=\"noopener\"><strong>Yusuan Xinghe วางแผนระบบคำนวณอวกาศรวม 24 ดาวเทียมให้เสร็จใน 2 ปี</strong>: — Guangzhou Daily / Dayoo</a>"
+      },
+      {
+        "date": "2026-12-12",
+        "html": "<a href=\"https://news.mydrivers.com/1/1172/1172851.htm\" target=\"_blank\" rel=\"noopener\"><strong>เปิด AI and Space Computing Challenge 2027 พร้อมโจทย์จราจร ทะเล และป่าไม้</strong>: — 快科技 / MyDrivers</a>"
+      }
+    ],
+    "summary_html": "<strong>① Yusuan Xinghe วางแผนระบบคำนวณอวกาศรวม 24 ดาวเทียมให้เสร็จใน 2 ปี(Guangzhou Daily / Dayoo)</strong> — Guangzhou Daily รายงานเมื่อวันที่ 12 ธันวาคม 2026 ว่า Wang Kai ซึ่งเป็น CEO ของ Yusuan Xinghe ระบุว่ามีดาวเทียมคำนวณ 2 ดวงอยู่ในวงโคจร บริษัทวางแผนทยอยปล่อยดาวเทียมเป็นกลุ่ม เพื่อสร้างระบบคำนวณอวกาศรวม 24 ดวงให้เสร็จภายใน 2 ปี Wang อธิบายรูปแบบแพ็กเกจบริการอุตสาหกรรมที่ประมวลข้อมูลสำรวจโลกใกล้แหล่งกำเนิดในอวกาศ แล้วส่งผลลัพธ์ลงสู่พื้นโลกผ่านบริการ token เขายกตัวอย่างพื้นที่ปลูกถั่วเหลืองและประมาณการผลผลิตตามสภาพอากาศสำหรับสถาบันการเงิน<br><br><strong>② เปิด AI and Space Computing Challenge 2027 พร้อมโจทย์จราจร ทะเล และป่าไม้(快科技 / MyDrivers)</strong> — MyDrivers รายงานเมื่อวันที่ 12 ธันวาคม 2026 ว่า Wang Jian แห่ง Zhejiang Lab และ Frederic Werner แห่ง International Telecommunication Union (ITU) เปิด AI and Space Computing Challenge 2027 ระหว่างการประชุม International Artificial Intelligence Open Innovation Conference (AIOI) ซึ่งจัดที่ Hangzhou ประเทศจีน วันที่ 10–11 ธันวาคม 2026 Werner ประกาศ 3 โจทย์ AI อวกาศ ได้แก่ การจัดการจราจรเมือง การปกป้องระบบนิเวศทะเล และการปกป้องป่าไม้ สื่อดังกล่าวรายงานว่าการแข่งขันครั้งแรกมี 258 ทีมจาก 36 ประเทศและภูมิภาคเข้าร่วม การแข่งขันนี้เริ่มขึ้นในเดือนธันวาคม 2025 โดย ITU, Zhejiang Lab และ China Academy of Information and Communications Technology ร่วมกันริเริ่ม<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://news.dayoo.com/finance/202612/12/171077_55033195.htm",
+        "label": "dayoo.com"
+      },
+      {
+        "url": "https://news.mydrivers.com/1/1172/1172851.htm",
+        "label": "mydrivers.com"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-11": {
     "date": "2026-12-11",
     "headlines": [
