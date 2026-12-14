@@ -1,4 +1,30 @@
 {
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "headlines": [
+      {
+        "date": "2026-12-11",
+        "html": "<a href=\"https://www.iceye.com/pt/newsroom/press-releases/iceye-portugal-inaugura-a-sua-primeira-f%C3%A1brica-de-sat%C3%A9lites-em-portugal\" target=\"_blank\" rel=\"noopener\"><strong>ICEYE opens Portugal radar-satellite factory, targets at least 30 a year by 2029</strong>: — ICEYE</a>"
+      }
+    ],
+    "summary_html": "<strong>① ICEYE opens Portugal radar-satellite factory, targets at least 30 a year by 2029(ICEYE)</strong> — According to an ICEYE announcement reported by Evertiq, ICEYE&#x27;s satellite factory at Alverca Space Hub in Alverca, Portugal, was inaugurated on December 11, 2026. The factory has a reported floor area of 600 m² and is intended to assemble, integrate and test ICEYE radar satellites. ICEYE Portugal plans to begin production in 2027. The company expects the factory to produce at least 30 satellites annually by 2029.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.iceye.com/pt/newsroom/press-releases/iceye-portugal-inaugura-a-sua-primeira-f%C3%A1brica-de-sat%C3%A9lites-em-portugal",
+        "label": "iceye.com"
+      },
+      {
+        "url": "https://evertiq.com/news/2026-12-14-iceye-opens-its-first-satellite-factory-in-portugal",
+        "label": "evertiq.com"
+      }
+    ],
+    "video": {
+      "id": "Uzeoh4iSXzQ",
+      "title": "[EN] 261215 ICEYE opens Portugal satellite factory, plans production in 2027",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-14": {
     "date": "2026-12-14",
     "headlines": [

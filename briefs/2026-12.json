@@ -1,4 +1,29 @@
 {
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "headlines": [
+      {
+        "date": "2026-12-11",
+        "html": "<a href=\"https://www.iceye.com/pt/newsroom/press-releases/iceye-portugal-inaugura-a-sua-primeira-f%C3%A1brica-de-sat%C3%A9lites-em-portugal\" target=\"_blank\" rel=\"noopener\"><strong>ICEYE, 포르투갈 레이더 위성 공장 개소…2029년까지 연 30기 이상 목표</strong>: — ICEYE</a>"
+      }
+    ],
+    "summary_html": "<strong>① ICEYE, 포르투갈 레이더 위성 공장 개소…2029년까지 연 30기 이상 목표(ICEYE)</strong> — ICEYE 발표를 전한 Evertiq에 따르면, 2026년 12월 11일 포르투갈 알베르카의 Alverca Space Hub에서 ICEYE 위성 공장이 문을 열었다. 보도된 공장 면적은 600m²이며, ICEYE 레이더 위성의 조립·통합·시험을 수행할 계획이다. ICEYE Portugal은 2027년 생산을 시작할 계획이다. 회사는 2029년까지 이 공장에서 연간 최소 30기의 위성을 생산할 것으로 예상한다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.iceye.com/pt/newsroom/press-releases/iceye-portugal-inaugura-a-sua-primeira-f%C3%A1brica-de-sat%C3%A9lites-em-portugal",
+        "label": "iceye.com"
+      },
+      {
+        "url": "https://evertiq.com/news/2026-12-14-iceye-opens-its-first-satellite-factory-in-portugal",
+        "label": "evertiq.com"
+      }
+    ],
+    "video": {
+      "id": "xJl3-KB1CWM",
+      "title": "ICEYE 포르투갈 위성 공장 개소…2027년 생산 시작 계획"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-14": {
     "date": "2026-12-14",
     "headlines": [

@@ -1,4 +1,30 @@
 {
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "headlines": [
+      {
+        "date": "2026-12-11",
+        "html": "<a href=\"https://www.iceye.com/pt/newsroom/press-releases/iceye-portugal-inaugura-a-sua-primeira-f%C3%A1brica-de-sat%C3%A9lites-em-portugal\" target=\"_blank\" rel=\"noopener\"><strong>ICEYE เปิดโรงงานดาวเทียมเรดาร์ในโปรตุเกส ตั้งเป้าอย่างน้อยปีละ 30 ดวงภายในปี 2029</strong>: — ICEYE</a>"
+      }
+    ],
+    "summary_html": "<strong>① ICEYE เปิดโรงงานดาวเทียมเรดาร์ในโปรตุเกส ตั้งเป้าอย่างน้อยปีละ 30 ดวงภายในปี 2029(ICEYE)</strong> — ตามประกาศของ ICEYE ที่ Evertiq รายงาน โรงงานดาวเทียมของ ICEYE ที่ Alverca Space Hub ในเมือง Alverca ประเทศโปรตุเกส เปิดเมื่อวันที่ 11 ธันวาคม 2026. โรงงานมีพื้นที่ตามรายงาน 600 ตารางเมตร และมีแผนทำหน้าที่ประกอบ บูรณาการ และทดสอบดาวเทียมเรดาร์ของ ICEYE. ICEYE Portugal วางแผนเริ่มการผลิตในปี 2027. บริษัทคาดว่าภายในปี 2029 โรงงานจะผลิตดาวเทียมได้อย่างน้อยปีละ 30 ดวง.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.iceye.com/pt/newsroom/press-releases/iceye-portugal-inaugura-a-sua-primeira-f%C3%A1brica-de-sat%C3%A9lites-em-portugal",
+        "label": "iceye.com"
+      },
+      {
+        "url": "https://evertiq.com/news/2026-12-14-iceye-opens-its-first-satellite-factory-in-portugal",
+        "label": "evertiq.com"
+      }
+    ],
+    "video": {
+      "id": "xJl3-KB1CWM",
+      "title": "ICEYE 포르투갈 위성 공장 개소…2027년 생산 시작 계획",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-14": {
     "date": "2026-12-14",
     "headlines": [
