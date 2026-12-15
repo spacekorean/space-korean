@@ -1,4 +1,41 @@
 {
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "headlines": [
+      {
+        "date": "2026-12-15",
+        "html": "<a href=\"https://www.thelec.kr/news/articleView.html?idxno=66844\" target=\"_blank\" rel=\"noopener\"><strong>큐알티, 우주 데이터센터용 AI 반도체 방사선 평가 기술 개발 중</strong>: — 디일렉(THE ELEC)</a>"
+      },
+      {
+        "date": "2026-12-14",
+        "html": "<a href=\"https://rocketlabcorp.com/updates/new-blog-post-50/\" target=\"_blank\" rel=\"noopener\"><strong>로켓랩, 비아샛의 에콰티스용 위성 본체 160기 계약 발표</strong>: — Rocket Lab Corporation</a>"
+      }
+    ],
+    "summary_html": "<strong>① 큐알티, 우주 데이터센터용 AI 반도체 방사선 평가 기술 개발 중(디일렉(THE ELEC))</strong> — 디일렉은 2026년 12월 15일 큐알티가 우주 데이터센터용 AI 반도체의 방사선 평가 기술을 개발 중이라고 보도했다. 업계 소식통을 인용한 보도에 따르면 개발 범위에는 AI 모듈카드의 단일사건효과(SEE)와 총이온화선량(TID) 등 방사선 영향 평가가 포함된다. 개발 착수일은 확인되지 않았다.<br><br><strong>② 로켓랩, 비아샛의 에콰티스용 위성 본체 160기 계약 발표(Rocket Lab Corporation)</strong> — 로켓랩은 2026년 12월 14일 비아샛으로부터 에콰티스용 플랫텔라이트 위성 본체 160기를 제작하는 기본 5억 9,100만 달러 규모의 계약을 수주했다고 발표했다. 로켓랩에 따르면 비아샛은 기본 계약과 별도로 잠재적 추가 금액이 약 10억 달러인 위성 본체 구매 옵션을 보유한다. 비아샛은 같은 날 에콰티스를 전 세계 단말 직접 연결과 첨단 이동위성서비스를 목표로 하는 우주·지상 공용 인프라 기업으로 설명했다. 12월 14일은 발표일이며 정확한 수주일이나 계약 체결일은 확인되지 않았다. 옵션 부여일과 향후 행사일, 정확한 서비스 개시일도 확인되지 않았다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://rocketlabcorp.com/updates/new-blog-post-50/",
+        "label": "rocketlabcorp.com"
+      },
+      {
+        "url": "https://investors.viasat.com/news-releases/news-release-details/viasat-selects-rocket-lab-provide-satellite-buses-equatys",
+        "label": "investors.viasat.com"
+      },
+      {
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=66844",
+        "label": "thelec.kr"
+      },
+      {
+        "url": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/",
+        "label": "Payload"
+      }
+    ],
+    "video": {
+      "id": "XE4tDhe5QiU",
+      "title": "큐알티 우주 AI 방사선 평가 기술 개발 중·로켓랩 위성 본체 160기 계약"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-15": {
     "date": "2026-12-15",
     "headlines": [

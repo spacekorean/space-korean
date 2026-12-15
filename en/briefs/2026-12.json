@@ -1,4 +1,42 @@
 {
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "headlines": [
+      {
+        "date": "2026-12-15",
+        "html": "<a href=\"https://www.thelec.kr/news/articleView.html?idxno=66844\" target=\"_blank\" rel=\"noopener\"><strong>QRT developing radiation assessment technology for orbital data center AI chips</strong>: — 디일렉(THE ELEC)</a>"
+      },
+      {
+        "date": "2026-12-14",
+        "html": "<a href=\"https://rocketlabcorp.com/updates/new-blog-post-50/\" target=\"_blank\" rel=\"noopener\"><strong>Rocket Lab announces Viasat contract for 160 satellite buses for Equatys</strong>: — Rocket Lab Corporation</a>"
+      }
+    ],
+    "summary_html": "<strong>① QRT developing radiation assessment technology for orbital data center AI chips(디일렉(THE ELEC))</strong> — THE ELEC reported on December 15, 2026 that QRT is developing radiation assessment technology for AI semiconductors intended for orbital data centers. Citing industry sources, the report says development includes assessing radiation effects in AI module cards, including single-event effects (SEE) and total ionizing dose (TID). The development start date has not been established.<br><br><strong>② Rocket Lab announces Viasat contract for 160 satellite buses for Equatys(Rocket Lab Corporation)</strong> — On December 14, 2026, Rocket Lab announced that Viasat had awarded it a $591 million base contract to build 160 Flatellite satellite buses for Equatys. According to Rocket Lab, Viasat also holds separate purchase options for additional satellite buses with a potential incremental value of approximately $1 billion. Viasat described Equatys that same day as a shared space and ground infrastructure company intended to enable global direct-to-device connectivity and advanced mobile satellite services. December 14 is the announcement date; the exact award or signing date has not been established. The option grant date, any future exercise date and an exact service-start date have not been established either.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://rocketlabcorp.com/updates/new-blog-post-50/",
+        "label": "rocketlabcorp.com"
+      },
+      {
+        "url": "https://investors.viasat.com/news-releases/news-release-details/viasat-selects-rocket-lab-provide-satellite-buses-equatys",
+        "label": "investors.viasat.com"
+      },
+      {
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=66844",
+        "label": "thelec.kr"
+      },
+      {
+        "url": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/",
+        "label": "Payload"
+      }
+    ],
+    "video": {
+      "id": "3t4lYZ2hNv8",
+      "title": "[EN] 261216 QRT Developing Space AI Radiation Assessment; Rocket Lab Wins 160-Bus Contract",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-15": {
     "date": "2026-12-15",
     "headlines": [

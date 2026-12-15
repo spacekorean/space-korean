@@ -1,4 +1,42 @@
 {
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "headlines": [
+      {
+        "date": "2026-12-15",
+        "html": "<a href=\"https://www.thelec.kr/news/articleView.html?idxno=66844\" target=\"_blank\" rel=\"noopener\"><strong>QRT กำลังพัฒนาเทคโนโลยีประเมินรังสีต่อชิป AI สำหรับศูนย์ข้อมูลในวงโคจร</strong>: — 디일렉(THE ELEC)</a>"
+      },
+      {
+        "date": "2026-12-14",
+        "html": "<a href=\"https://rocketlabcorp.com/updates/new-blog-post-50/\" target=\"_blank\" rel=\"noopener\"><strong>Rocket Lab ประกาศสัญญาจาก Viasat ผลิตแพลตฟอร์มดาวเทียม 160 ชุดให้ Equatys</strong>: — Rocket Lab Corporation</a>"
+      }
+    ],
+    "summary_html": "<strong>① QRT กำลังพัฒนาเทคโนโลยีประเมินรังสีต่อชิป AI สำหรับศูนย์ข้อมูลในวงโคจร(디일렉(THE ELEC))</strong> — THE ELEC รายงานเมื่อวันที่ 15 ธันวาคม 2026 ว่า QRT กำลังพัฒนาเทคโนโลยีประเมินผลกระทบจากรังสีต่อเซมิคอนดักเตอร์ AI สำหรับศูนย์ข้อมูลในวงโคจร รายงานซึ่งอ้างแหล่งข่าวในอุตสาหกรรมระบุว่า ขอบเขตการพัฒนารวมถึงการประเมินผลกระทบจากรังสีต่อการ์ดโมดูล AI ทั้งผลกระทบแบบเหตุการณ์เดี่ยว (SEE) และปริมาณรังสีไอออไนซ์สะสม (TID) ยังไม่มีข้อมูลยืนยันวันที่เริ่มพัฒนา<br><br><strong>② Rocket Lab ประกาศสัญญาจาก Viasat ผลิตแพลตฟอร์มดาวเทียม 160 ชุดให้ Equatys(Rocket Lab Corporation)</strong> — วันที่ 14 ธันวาคม 2026 Rocket Lab ประกาศว่าได้รับสัญญาหลักมูลค่า 591 ล้านดอลลาร์จาก Viasat เพื่อผลิตแพลตฟอร์มดาวเทียม Flatellite 160 ชุดสำหรับ Equatys ตามข้อมูลของ Rocket Lab ทาง Viasat ยังมีสิทธิเลือกซื้อแพลตฟอร์มดาวเทียมเพิ่มเติมแยกจากสัญญาหลัก โดยมีมูลค่าเพิ่มที่เป็นไปได้ประมาณ 1 พันล้านดอลลาร์ ในวันเดียวกัน Viasat อธิบายว่า Equatys เป็นบริษัทโครงสร้างพื้นฐานอวกาศและภาคพื้นดินสำหรับใช้ร่วมกัน ซึ่งมีเป้าหมายรองรับการเชื่อมต่อตรงถึงอุปกรณ์ทั่วโลกและบริการสื่อสารผ่านดาวเทียมเคลื่อนที่ขั้นสูง วันที่ 14 ธันวาคมเป็นวันประกาศ โดยยังไม่มีข้อมูลยืนยันวันที่ได้รับสัญญาหรือลงนามที่แน่นอน ยังไม่มีข้อมูลยืนยันวันที่ให้สิทธิซื้อเพิ่ม วันที่อาจใช้สิทธิในอนาคต หรือวันเริ่มให้บริการที่แน่นอน<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://rocketlabcorp.com/updates/new-blog-post-50/",
+        "label": "rocketlabcorp.com"
+      },
+      {
+        "url": "https://investors.viasat.com/news-releases/news-release-details/viasat-selects-rocket-lab-provide-satellite-buses-equatys",
+        "label": "investors.viasat.com"
+      },
+      {
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=66844",
+        "label": "thelec.kr"
+      },
+      {
+        "url": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/",
+        "label": "Payload"
+      }
+    ],
+    "video": {
+      "id": "XE4tDhe5QiU",
+      "title": "큐알티 우주 AI 방사선 평가 기술 개발 중·로켓랩 위성 본체 160기 계약",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-15": {
     "date": "2026-12-15",
     "headlines": [
