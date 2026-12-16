@@ -1,4 +1,45 @@
 {
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "headlines": [
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://www.axiomspace.com/release/axiom-space-demonstrates-post-quantum-encrypted-ai-workload-orchestration-and-live-migration-on-kepler-satellites\" target=\"_blank\" rel=\"noopener\"><strong>Axiom Space รายงานส่งต่องาน AI เข้ารหัสระหว่างดาวเทียมโดยไม่หยุดงาน</strong>: — Axiom Space</a>"
+      },
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://sidusspace.com/2026/12/16/how-is-the-gnc-doing-sidus-spaces-lizziesat-3-now-answers-operator-questions-from-orbit/\" target=\"_blank\" rel=\"noopener\"><strong>Sidus Space รายงานสาธิต LizzieSat-3 ตอบคำถามภาษาธรรมชาติในวงโคจร</strong>: — Sidus Space</a>"
+      },
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://www.xinhuanet.com/photo/20261216/d26da537cab2456395dd7ca31939df67/c.html\" target=\"_blank\" rel=\"noopener\"><strong>Taijing-6 เข้าวงโคจร MinoSpace ระบุความสามารถวางแผนเองและประมวลผลบนดาวเทียม</strong>: — Xinhua News Agency / Xinhuanet</a>"
+      }
+    ],
+    "summary_html": "<strong>① Axiom Space รายงานส่งต่องาน AI เข้ารหัสระหว่างดาวเทียมโดยไม่หยุดงาน(Axiom Space)</strong> — Axiom Space ประกาศเมื่อวันที่ 16 ธันวาคม 2026 ว่าได้ย้ายงาน AI ที่กำลังทำงานและได้รับการปกป้องด้วยการเข้ารหัสต้านควอนตัมระหว่างดาวเทียม 2 ดวง ผ่านเครือข่ายถ่ายทอดข้อมูลด้วยแสงของ Kepler Communications โดยงานไม่หยุดชะงัก. ดาวเทียม 2 ดวงนี้คือจุดส่งและจุดรับของการส่งต่องานที่บริษัทรายงาน. ไม่ได้ระบุวันที่สาธิต.<br><br><strong>② Sidus Space รายงานสาธิต LizzieSat-3 ตอบคำถามภาษาธรรมชาติในวงโคจร(Sidus Space)</strong> — Sidus Space ประกาศเมื่อวันที่ 16 ธันวาคม 2026 ถึงการสาธิตที่ LizzieSat-3 ตอบคำถามภาษาธรรมชาติของผู้ควบคุมในวงโคจร. บริษัทระบุว่าการอัปโหลดซอฟต์แวร์เพิ่มความสามารถอนุมานด้วยภาษาธรรมชาติบนดาวเทียมให้ SpacePilot ของ CUS-GNC และส่วนการอนุมานนี้ไม่ต้องใช้ GPU. ไม่ได้ระบุวันที่อัปโหลดและทดสอบที่แน่นอน.<br><br><strong>③ Taijing-6 เข้าวงโคจร MinoSpace ระบุความสามารถวางแผนเองและประมวลผลบนดาวเทียม(Xinhua News Agency / Xinhuanet)</strong> — Xinhua News Agency รายงานว่า Taijing-6 ถูกปล่อยด้วย Lijian-1 Y16 เมื่อวันที่ 16 ธันวาคม 2026 และเข้าสู่วงโคจรเป้าหมายสำเร็จ. China News Service / ECNS อ้าง CAS Space รายงานการปล่อยและการเข้าสู่วงโคจรเช่นกัน พร้อมระบุเวลาปล่อยเป็น 11:21 ตามเวลาปักกิ่ง (UTC+08:00). ในประกาศวันที่ 16 ธันวาคม 2026 MinoSpace อธิบายความสามารถของดาวเทียมในการวางแผนภารกิจเองและประมวลผลข้อมูลบนดาวเทียม. ไม่ได้ระบุช่วงเวลาที่นำความสามารถเหล่านี้มาใช้ หรือวันที่ของการสาธิตประมวลผลในวงโคจรแยกต่างหาก.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.axiomspace.com/release/axiom-space-demonstrates-post-quantum-encrypted-ai-workload-orchestration-and-live-migration-on-kepler-satellites",
+        "label": "axiomspace.com"
+      },
+      {
+        "url": "https://sidusspace.com/2026/12/16/how-is-the-gnc-doing-sidus-spaces-lizziesat-3-now-answers-operator-questions-from-orbit/",
+        "label": "sidusspace.com"
+      },
+      {
+        "url": "https://www.xinhuanet.com/photo/20261216/d26da537cab2456395dd7ca31939df67/c.html",
+        "label": "xinhuanet.com"
+      },
+      {
+        "url": "https://www.minospace.cn/news_detail.html?id=265",
+        "label": "minospace.cn"
+      },
+      {
+        "url": "https://www.ecns.cn/m/cns-wire/2026-12-16/detail-ihfnzsym3212793.shtml",
+        "label": "ecns.cn"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-16": {
     "date": "2026-12-16",
     "headlines": [

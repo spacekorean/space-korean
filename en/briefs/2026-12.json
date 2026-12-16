@@ -1,4 +1,45 @@
 {
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "headlines": [
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://www.axiomspace.com/release/axiom-space-demonstrates-post-quantum-encrypted-ai-workload-orchestration-and-live-migration-on-kepler-satellites\" target=\"_blank\" rel=\"noopener\"><strong>Axiom reports uninterrupted encrypted AI handoff between satellites</strong>: — Axiom Space</a>"
+      },
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://sidusspace.com/2026/12/16/how-is-the-gnc-doing-sidus-spaces-lizziesat-3-now-answers-operator-questions-from-orbit/\" target=\"_blank\" rel=\"noopener\"><strong>Sidus reports LizzieSat-3 natural-language Q&amp;A demonstration in orbit</strong>: — Sidus Space</a>"
+      },
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://www.xinhuanet.com/photo/20261216/d26da537cab2456395dd7ca31939df67/c.html\" target=\"_blank\" rel=\"noopener\"><strong>Taijing-6 reaches orbit; MinoSpace describes autonomous planning and onboard processing</strong>: — Xinhua News Agency / Xinhuanet</a>"
+      }
+    ],
+    "summary_html": "<strong>① Axiom reports uninterrupted encrypted AI handoff between satellites(Axiom Space)</strong> — Axiom Space announced on December 16, 2026 that it had moved a running AI workload protected by post-quantum encryption between two satellites over Kepler Communications’ optical data relay network without interruption. The two satellites are the sending and receiving endpoints of the reported handoff. The demonstration date was not specified.<br><br><strong>② Sidus reports LizzieSat-3 natural-language Q&amp;A demonstration in orbit(Sidus Space)</strong> — Sidus Space announced on December 16, 2026 an orbital demonstration in which LizzieSat-3 answered operators’ natural-language questions. The company said a software upload gave CUS-GNC’s SpacePilot onboard natural-language reasoning, and that this reasoning layer requires no GPU. Exact upload and test dates were not specified.<br><br><strong>③ Taijing-6 reaches orbit; MinoSpace describes autonomous planning and onboard processing(Xinhua News Agency / Xinhuanet)</strong> — Xinhua News Agency reported that Taijing-6 launched aboard Lijian-1 Y16 on December 16, 2026 and reached its intended orbit. China News Service / ECNS, citing CAS Space, also reported the launch and orbit entry and identified the launch time as 11:21 a.m. Beijing time (UTC+08:00). In its December 16, 2026 announcement, MinoSpace described the satellite’s autonomous task planning and onboard data processing capabilities. Implementation timing and the date of any separate orbital processing demonstration were not specified.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.axiomspace.com/release/axiom-space-demonstrates-post-quantum-encrypted-ai-workload-orchestration-and-live-migration-on-kepler-satellites",
+        "label": "axiomspace.com"
+      },
+      {
+        "url": "https://sidusspace.com/2026/12/16/how-is-the-gnc-doing-sidus-spaces-lizziesat-3-now-answers-operator-questions-from-orbit/",
+        "label": "sidusspace.com"
+      },
+      {
+        "url": "https://www.xinhuanet.com/photo/20261216/d26da537cab2456395dd7ca31939df67/c.html",
+        "label": "xinhuanet.com"
+      },
+      {
+        "url": "https://www.minospace.cn/news_detail.html?id=265",
+        "label": "minospace.cn"
+      },
+      {
+        "url": "https://www.ecns.cn/m/cns-wire/2026-12-16/detail-ihfnzsym3212793.shtml",
+        "label": "ecns.cn"
+      }
+    ],
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-16": {
     "date": "2026-12-16",
     "headlines": [
