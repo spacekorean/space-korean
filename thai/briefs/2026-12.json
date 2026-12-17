@@ -1,4 +1,38 @@
 {
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "headlines": [
+      {
+        "date": "2026-12-17",
+        "html": "<a href=\"https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/\" target=\"_blank\" rel=\"noopener\"><strong>Frequency Forward ขอถอนอนุมัติ Starmind และให้ U.S. Congress ประเมินผลกระทบ</strong>: — Payload</a>"
+      },
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://www.1-act.com/about/news/act-acquires-creare-and-thermavant/\" target=\"_blank\" rel=\"noopener\"><strong>ACT ประกาศซื้อกิจการ Creare และ ThermAvant เสร็จสิ้นแล้ว</strong>: — Advanced Cooling Technologies, Inc.</a>"
+      }
+    ],
+    "summary_html": "<strong>① Frequency Forward ขอถอนอนุมัติ Starmind และให้ U.S. Congress ประเมินผลกระทบ(Payload)</strong> — ตามรายงานของ Payload วันที่ 17 ธันวาคม 2026 Frequency Forward ส่งจดหมายถึง Brendan Carr ประธาน FCC เมื่อวันที่ 16 ธันวาคม เพื่อขอให้ถอนการอนุมัติกลุ่มดาวเทียมศูนย์ข้อมูลในวงโคจร Starmind ของ SpaceX. กลุ่มนี้เรียกร้องให้ U.S. Congress ประเมินอย่างรอบด้านและโปร่งใส ทั้งผลกระทบด้านสิ่งแวดล้อม เศรษฐกิจ เทคนิค ความมั่นคงชาติ และผลสะสมต่อสภาพแวดล้อมในวงโคจร. Payload ระบุว่า Starmind เป็นแผนกลุ่มดาวเทียมจำนวน 1,000,000 ดวง.<br><br><strong>② ACT ประกาศซื้อกิจการ Creare และ ThermAvant เสร็จสิ้นแล้ว(Advanced Cooling Technologies, Inc.)</strong> — Advanced Cooling Technologies (ACT) ประกาศเมื่อวันที่ 16 ธันวาคม 2026 ว่าได้ซื้อกิจการ Creare และ ThermAvant แล้ว. ACT ระบุว่าผลิตภัณฑ์ของ Creare มีทั้งเครื่องทำความเย็นอุณหภูมิต่ำจัดและปั๊ม. ตามข้อมูลของ ACT ผลิตภัณฑ์ท่อความร้อนแบบสั่น หรือ Oscillating Heat Pipe (OHP) ของ ThermAvant ระบายความร้อนจากอุปกรณ์อิเล็กทรอนิกส์สมรรถนะสูง และมีการใช้ในดาวเทียมวงโคจรต่ำเพิ่มขึ้น.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/",
+        "label": "Payload"
+      },
+      {
+        "url": "https://www.1-act.com/about/news/act-acquires-creare-and-thermavant/",
+        "label": "1-act.com"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+        "label": "PR Newswire"
+      }
+    ],
+    "video": {
+      "id": "qOkAtgDJ4yc",
+      "title": "Starmind 승인 철회 요청·ACT의 Creare·ThermAvant 인수 | 2026년 12월 18일",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-17": {
     "date": "2026-12-17",
     "headlines": [

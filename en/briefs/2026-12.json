@@ -1,4 +1,38 @@
 {
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "headlines": [
+      {
+        "date": "2026-12-17",
+        "html": "<a href=\"https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/\" target=\"_blank\" rel=\"noopener\"><strong>Frequency Forward seeks Starmind approval revocation and congressional assessment</strong>: — Payload</a>"
+      },
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://www.1-act.com/about/news/act-acquires-creare-and-thermavant/\" target=\"_blank\" rel=\"noopener\"><strong>ACT announces completed acquisitions of Creare and ThermAvant</strong>: — Advanced Cooling Technologies, Inc.</a>"
+      }
+    ],
+    "summary_html": "<strong>① Frequency Forward seeks Starmind approval revocation and congressional assessment(Payload)</strong> — According to Payload&#x27;s December 17, 2026 report, Frequency Forward sent FCC Chair Brendan Carr a letter on December 16 requesting revocation of approval for SpaceX&#x27;s Starmind orbital data center constellation. The group called for a comprehensive, transparent U.S. congressional assessment of environmental, economic, technical and national-security implications, including cumulative effects on the orbital environment. Payload describes Starmind as a planned constellation of 1,000,000 satellites.<br><br><strong>② ACT announces completed acquisitions of Creare and ThermAvant(Advanced Cooling Technologies, Inc.)</strong> — Advanced Cooling Technologies (ACT) announced on December 16, 2026 that it had acquired Creare and ThermAvant. According to ACT, Creare&#x27;s products include cryocoolers and pumps. ACT says ThermAvant&#x27;s Oscillating Heat Pipe (OHP) products dissipate heat from high-performance electronics and are increasingly used in low-Earth-orbit satellites.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/",
+        "label": "Payload"
+      },
+      {
+        "url": "https://www.1-act.com/about/news/act-acquires-creare-and-thermavant/",
+        "label": "1-act.com"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+        "label": "PR Newswire"
+      }
+    ],
+    "video": {
+      "id": "UVv5BiLmzm0",
+      "title": "[EN] 261218 Starmind revocation request; ACT acquires Creare and ThermAvant | December 18, 2026",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-17": {
     "date": "2026-12-17",
     "headlines": [

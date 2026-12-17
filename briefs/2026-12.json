@@ -1,4 +1,37 @@
 {
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "headlines": [
+      {
+        "date": "2026-12-17",
+        "html": "<a href=\"https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/\" target=\"_blank\" rel=\"noopener\"><strong>Frequency Forward, Starmind 승인 철회·미 의회 평가 요청</strong>: — Payload</a>"
+      },
+      {
+        "date": "2026-12-16",
+        "html": "<a href=\"https://www.1-act.com/about/news/act-acquires-creare-and-thermavant/\" target=\"_blank\" rel=\"noopener\"><strong>ACT, Creare·ThermAvant 인수 완료 발표</strong>: — Advanced Cooling Technologies, Inc.</a>"
+      }
+    ],
+    "summary_html": "<strong>① Frequency Forward, Starmind 승인 철회·미 의회 평가 요청(Payload)</strong> — Payload의 2026년 12월 17일 보도에 따르면, Frequency Forward는 12월 16일 Brendan Carr 미국 연방통신위원회(FCC) 위원장에게 SpaceX의 Starmind 우주 데이터센터 컨스텔레이션 승인 철회를 요청하는 서한을 보냈다. 이 단체는 미 의회에 환경·경제·기술·국가안보 영향과 궤도 환경의 누적 영향을 포괄적이고 투명하게 평가하도록 요구했다. Payload가 전한 Starmind의 계획 규모는 위성 1,000,000기다.<br><br><strong>② ACT, Creare·ThermAvant 인수 완료 발표(Advanced Cooling Technologies, Inc.)</strong> — Advanced Cooling Technologies(ACT)는 2026년 12월 16일 Creare와 ThermAvant 인수를 완료했다고 발표했다. ACT에 따르면 Creare의 제품에는 극저온 냉각기와 펌프가 포함된다. ACT는 ThermAvant의 진동형 히트파이프(OHP)가 고성능 전자장비의 열을 배출하며 저궤도 위성에서 사용이 늘고 있다고 설명했다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/",
+        "label": "Payload"
+      },
+      {
+        "url": "https://www.1-act.com/about/news/act-acquires-creare-and-thermavant/",
+        "label": "1-act.com"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/act-acquires-creare-and-thermavant-302968850.html",
+        "label": "PR Newswire"
+      }
+    ],
+    "video": {
+      "id": "qOkAtgDJ4yc",
+      "title": "Starmind 승인 철회 요청·ACT의 Creare·ThermAvant 인수 | 2026년 12월 18일"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-17": {
     "date": "2026-12-17",
     "headlines": [
