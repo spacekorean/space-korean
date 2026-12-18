@@ -1,4 +1,34 @@
 {
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "headlines": [
+      {
+        "date": "2026-12-17",
+        "html": "<a href=\"https://www.benzinga.com/markets/prediction-markets/26/12/64274053/musk-space-data-centers-lonestar\" target=\"_blank\" rel=\"noopener\"><strong>CEO ของ Lonestar คาดใช้ดาวเทียม 24–25 ดวงเพื่อเก็บข้อมูลในอวกาศทั่วโลก</strong>: — Benzinga</a>"
+      },
+      {
+        "date": "2026-12-17",
+        "html": "<a href=\"https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space\" target=\"_blank\" rel=\"noopener\"><strong>Rocket Lab ประกาศซื้อกิจการ Iridium Communications เสร็จสิ้น</strong>: — Rocket Lab Corporation</a>"
+      }
+    ],
+    "summary_html": "<strong>① CEO ของ Lonestar คาดใช้ดาวเทียม 24–25 ดวงเพื่อเก็บข้อมูลในอวกาศทั่วโลก(Benzinga)</strong> — Benzinga รายงานเมื่อ 17 ธันวาคม 2026 ว่า Stephen Eisele ซึ่งเป็น CEO ของ Lonestar Data Holdings ประเมินว่าเครือข่ายเก็บข้อมูลในอวกาศที่วางแผนไว้อาจครอบคลุมทั่วโลกได้ในอนาคตด้วยดาวเทียม 24–25 ดวง Eisele ยังประเมินว่าการเก็บข้อมูล 1 PB ต้องใช้กำลังไฟประมาณ 150 W<br><br><strong>② Rocket Lab ประกาศซื้อกิจการ Iridium Communications เสร็จสิ้น(Rocket Lab Corporation)</strong> — Rocket Lab ประกาศเมื่อ 17 ธันวาคม 2026 ว่าการซื้อกิจการ Iridium Communications เสร็จสิ้นแล้ว ตามข้อมูลของ Rocket Lab นั้น Iridium ใช้งานกลุ่มดาวเทียมวงโคจรโลกต่ำ 66 ดวงที่เชื่อมต่อกัน และให้บริการเสียงและข้อมูลทั่วโลก<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64274053/musk-space-data-centers-lonestar",
+        "label": "benzinga.com"
+      },
+      {
+        "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+        "label": "investors.rocketlabcorp.com"
+      }
+    ],
+    "video": {
+      "id": "K6oeaMWut2A",
+      "title": "론스타의 우주 저장망 구상 | 로켓랩, 이리듐 인수 완료 발표",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-18": {
     "date": "2026-12-18",
     "headlines": [

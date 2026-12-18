@@ -1,4 +1,33 @@
 {
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "headlines": [
+      {
+        "date": "2026-12-17",
+        "html": "<a href=\"https://www.benzinga.com/markets/prediction-markets/26/12/64274053/musk-space-data-centers-lonestar\" target=\"_blank\" rel=\"noopener\"><strong>론스타 CEO, 전 세계 우주 저장망에 위성 24~25기 추산</strong>: — Benzinga</a>"
+      },
+      {
+        "date": "2026-12-17",
+        "html": "<a href=\"https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space\" target=\"_blank\" rel=\"noopener\"><strong>로켓랩, 이리듐 커뮤니케이션스 인수 완료 발표</strong>: — Rocket Lab Corporation</a>"
+      }
+    ],
+    "summary_html": "<strong>① 론스타 CEO, 전 세계 우주 저장망에 위성 24~25기 추산(Benzinga)</strong> — 2026년 12월 17일 Benzinga 보도에 따르면, 론스타 데이터 홀딩스(Lonestar Data Holdings) CEO 스티븐 아이즐(Stephen Eisele)은 계획 중인 우주 저장망이 향후 위성 24~25기로 전 세계를 아우를 수 있다고 추산했다. 아이즐은 저장 용량 1 PB당 약 150 W가 필요할 것으로 추정했다.<br><br><strong>② 로켓랩, 이리듐 커뮤니케이션스 인수 완료 발표(Rocket Lab Corporation)</strong> — 로켓랩(Rocket Lab)은 2026년 12월 17일 이리듐 커뮤니케이션스(Iridium Communications) 인수가 완료됐다고 발표했다. 로켓랩에 따르면 이리듐은 위성 66기가 서로 연결된 지구 저궤도 컨스텔레이션을 운영하며 전 세계 음성·데이터 서비스를 제공한다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64274053/musk-space-data-centers-lonestar",
+        "label": "benzinga.com"
+      },
+      {
+        "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+        "label": "investors.rocketlabcorp.com"
+      }
+    ],
+    "video": {
+      "id": "K6oeaMWut2A",
+      "title": "론스타의 우주 저장망 구상 | 로켓랩, 이리듐 인수 완료 발표"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-18": {
     "date": "2026-12-18",
     "headlines": [
