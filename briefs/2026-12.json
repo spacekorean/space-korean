@@ -1,4 +1,45 @@
 {
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "headlines": [
+      {
+        "date": "2026-12-18",
+        "html": "<a href=\"https://prtimes.com/main/html/rd/p/000000028.000155075.html\" target=\"_blank\" rel=\"noopener\"><strong>스페이스블라스트, LIVC 정회원 가입 발표…달 데이터 처리·AI 활용 지원 계획</strong>: — PR TIMES</a>"
+      },
+      {
+        "date": "2026-12-19",
+        "html": "<a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos\" target=\"_blank\" rel=\"noopener\"><strong>스타십 16차 시험비행, Starlink V3 24기 배치·양단 포획 시도 계획</strong>: — Space.com</a>"
+      }
+    ],
+    "summary_html": "<strong>① 스페이스블라스트, LIVC 정회원 가입 발표…달 데이터 처리·AI 활용 지원 계획(PR TIMES)</strong> — 스페이스블라스트는 PR TIMES에 게재한 2026년 12월 18일 발표에서 달면산업비전협의회(LIVC) 정회원 가입을 알렸다. 회사는 JAXA 우주전략기금에 선정된 궤도상 데이터센터 구축기술 과제에 따라 우주 데이터센터 기반 기술을 개발 중이라고 밝혔다. 협의회 참여를 통해 달 활동에서 얻은 데이터의 현지 처리와 장비 상태 감시 등 AI 활용을 지원할 계획이다. 제시된 근거에는 정확한 가입일, 개발 착수일, 기금 선정일과 활용 일정이 명시되지 않았다.<br><br><strong>② 스타십 16차 시험비행, Starlink V3 24기 배치·양단 포획 시도 계획(Space.com)</strong> — 2026년 12월 20일 갱신된 Space.com 보도에 따르면 스페이스 엑스의 스타십 16차 시험비행은 가장 이른 발사 목표를 12월 20일 16:00 EST·21:00 GMT로 잡았으며, 한국은 12월 21일 06:00, 태국은 같은 날 04:00에 해당한다. 같은 매체는 일론 머스크가 날씨로 발사가 미국 현지 날짜 12월 21일로 늦춰질 가능성을 언급했다고 전했다. 12월 19일 Space.com 보도에 따르면 상단 기체는 Starlink V3 위성 24기를 지구 저궤도에 배치할 계획이다. 같은 날 KRGV는 스페이스 엑스가 동일 임무에서 스타십 상단과 슈퍼 헤비 부스터를 발사장으로 복귀시켜 각각 포획을 시도할 계획이라고 보도했다. 배치와 회수 시점은 발사에 달려 있으며, 인용된 보도는 발사·배치·회수 결과를 확인해 주지 않는다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://prtimes.com/main/html/rd/p/000000028.000155075.html",
+        "label": "prtimes.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.krgv.com/news/starship-16th-flight-test-could-still-launch-sunday-at-boca-chica-weather-permitting",
+        "label": "krgv.com"
+      }
+    ],
+    "video": {
+      "id": "gQOinnN6Vsk",
+      "title": "12월 21일 | 스페이스블라스트 LIVC 가입·스타십 16차 시험비행 계획"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-19": {
     "date": "2026-12-19",
     "headlines": [

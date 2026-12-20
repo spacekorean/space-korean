@@ -1,4 +1,46 @@
 {
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "headlines": [
+      {
+        "date": "2026-12-18",
+        "html": "<a href=\"https://prtimes.com/main/html/rd/p/000000028.000155075.html\" target=\"_blank\" rel=\"noopener\"><strong>SpaceBlast announces full LIVC membership and plans to support lunar data processing and AI</strong>: — PR TIMES</a>"
+      },
+      {
+        "date": "2026-12-19",
+        "html": "<a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos\" target=\"_blank\" rel=\"noopener\"><strong>Starship Flight 16 plans 24 Starlink V3 deployments and catch attempts for both stages</strong>: — Space.com</a>"
+      }
+    ],
+    "summary_html": "<strong>① SpaceBlast announces full LIVC membership and plans to support lunar data processing and AI(PR TIMES)</strong> — In a December 18, 2026 announcement published on PR TIMES, SpaceBlast announced full membership in the Lunar Industry Vision Council (LIVC). The company says it is developing foundational space data center technologies under the orbital data center construction technology theme selected by JAXA’s Space Strategy Fund. Through its council participation, it plans to support local processing of data obtained through lunar activities and AI applications including equipment-condition monitoring. The cited evidence does not specify the admission date, development start, fund-selection date or application timetable.<br><br><strong>② Starship Flight 16 plans 24 Starlink V3 deployments and catch attempts for both stages(Space.com)</strong> — Space.com reports updated on December 20, 2026 put the earliest launch target for SpaceX’s Starship Flight 16 at December 20, 16:00 EST or 21:00 GMT, equivalent to December 21 at 06:00 in Korea and 04:00 in Thailand. The outlet attributes to Elon Musk the possibility that weather could delay launch to December 21 on the United States launch-site calendar. Space.com’s December 19 report says the upper stage is planned to deploy 24 Starlink V3 satellites into low Earth orbit. KRGV reported the same day that SpaceX plans to return both the Starship upper stage and Super Heavy booster to the launch site for catch attempts during the same mission. Deployment and recovery timing depend on launch, and the cited reports do not establish launch, deployment or recovery outcomes.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://prtimes.com/main/html/rd/p/000000028.000155075.html",
+        "label": "prtimes.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.krgv.com/news/starship-16th-flight-test-could-still-launch-sunday-at-boca-chica-weather-permitting",
+        "label": "krgv.com"
+      }
+    ],
+    "video": {
+      "id": "Z_VbFN43E8U",
+      "title": "[EN] 261221 December 21 | SpaceBlast joins LIVC; Starship Flight 16 plans",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-19": {
     "date": "2026-12-19",
     "headlines": [

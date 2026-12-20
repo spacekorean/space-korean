@@ -1,4 +1,46 @@
 {
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "headlines": [
+      {
+        "date": "2026-12-18",
+        "html": "<a href=\"https://prtimes.com/main/html/rd/p/000000028.000155075.html\" target=\"_blank\" rel=\"noopener\"><strong>SpaceBlast ประกาศเป็นสมาชิกเต็มรูปแบบของ LIVC พร้อมแผนหนุนการประมวลผลข้อมูลดวงจันทร์และ AI</strong>: — PR TIMES</a>"
+      },
+      {
+        "date": "2026-12-19",
+        "html": "<a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos\" target=\"_blank\" rel=\"noopener\"><strong>Starship เที่ยวบินทดสอบที่ 16 วางแผนปล่อย Starlink V3 24 ดวงและพยายามจับจรวดทั้ง 2 ส่วนกลับ</strong>: — Space.com</a>"
+      }
+    ],
+    "summary_html": "<strong>① SpaceBlast ประกาศเป็นสมาชิกเต็มรูปแบบของ LIVC พร้อมแผนหนุนการประมวลผลข้อมูลดวงจันทร์และ AI(PR TIMES)</strong> — SpaceBlast ประกาศผ่าน PR TIMES เมื่อ 18 ธันวาคม 2026 ว่าได้เป็นสมาชิกเต็มรูปแบบของ Lunar Industry Vision Council (LIVC). บริษัทระบุว่ากำลังพัฒนาเทคโนโลยีพื้นฐานสำหรับศูนย์ข้อมูลอวกาศ ภายใต้หัวข้อเทคโนโลยีสร้างศูนย์ข้อมูลในวงโคจรที่ JAXA Space Strategy Fund คัดเลือก. ผ่านการเข้าร่วมสภา บริษัทมีแผนสนับสนุนการประมวลผลข้อมูลจากกิจกรรมบนดวงจันทร์ในพื้นที่ และการประยุกต์ใช้ AI เช่นการติดตามสภาพอุปกรณ์. หลักฐานที่อ้างอิงไม่ได้ระบุวันเข้าเป็นสมาชิก วันเริ่มพัฒนา วันที่กองทุนคัดเลือก หรือกำหนดนำไปใช้งาน.<br><br><strong>② Starship เที่ยวบินทดสอบที่ 16 วางแผนปล่อย Starlink V3 24 ดวงและพยายามจับจรวดทั้ง 2 ส่วนกลับ(Space.com)</strong> — รายงาน Space.com ที่อัปเดตเมื่อ 20 ธันวาคม 2026 ระบุเป้าหมายปล่อย Starship เที่ยวบินทดสอบที่ 16 ของ SpaceX เร็วที่สุดวันที่ 20 ธันวาคม เวลา 16:00 EST หรือ 21:00 GMT ตรงกับ 21 ธันวาคม เวลา 06:00 ในเกาหลี และ 04:00 ในไทย. สื่อดังกล่าวรายงานว่า Elon Musk ระบุความเป็นไปได้ที่สภาพอากาศจะทำให้เลื่อนไปเป็น 21 ธันวาคมตามวันที่ฐานปล่อยในสหรัฐฯ. รายงาน Space.com วันที่ 19 ธันวาคมระบุแผนให้ส่วนบนปล่อยดาวเทียม Starlink V3 จำนวน 24 ดวงสู่วงโคจรต่ำของโลก. KRGV รายงานในวันเดียวกันว่า SpaceX วางแผนนำส่วนบนของ Starship และบูสเตอร์ Super Heavy กลับมาพยายามจับที่ฐานปล่อยภายในภารกิจเดียวกัน. เวลาปล่อยดาวเทียมและนำจรวดกลับขึ้นอยู่กับการปล่อยจรวด โดยรายงานที่อ้างอิงยังไม่ได้ยืนยันผลการปล่อยจรวด การปล่อยดาวเทียม หรือการนำจรวดกลับ.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://prtimes.com/main/html/rd/p/000000028.000155075.html",
+        "label": "prtimes.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.krgv.com/news/starship-16th-flight-test-could-still-launch-sunday-at-boca-chica-weather-permitting",
+        "label": "krgv.com"
+      }
+    ],
+    "video": {
+      "id": "gQOinnN6Vsk",
+      "title": "12월 21일 | 스페이스블라스트 LIVC 가입·스타십 16차 시험비행 계획",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-19": {
     "date": "2026-12-19",
     "headlines": [
