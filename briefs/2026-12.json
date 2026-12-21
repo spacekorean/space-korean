@@ -1,4 +1,57 @@
 {
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "headlines": [
+      {
+        "date": "2026-12-21",
+        "html": "<a href=\"https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html\" target=\"_blank\" rel=\"noopener\"><strong>키오시아, JAXA 기금 지원으로 저궤도용 자가회복 SSD 연구 착수 발표</strong>: — KIOXIA Corporation</a>"
+      },
+      {
+        "date": "2026-12-21",
+        "html": "<a href=\"https://www.ithome.com/1/044/875.htm\" target=\"_blank\" rel=\"noopener\"><strong>홍칭테크놀로지, 슝안-1 컴퓨팅 탑재체 1.0 궤도 시험 성공 발표</strong>: — IT之家</a>"
+      },
+      {
+        "date": "2026-12-20",
+        "html": "<a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch\" target=\"_blank\" rel=\"noopener\"><strong>Space.com: 스페이스 엑스, 12월 18일 플로리다서 슈퍼헤비 연료 주입 시험</strong>: — Space.com</a>"
+      }
+    ],
+    "summary_html": "<strong>① 키오시아, JAXA 기금 지원으로 저궤도용 자가회복 SSD 연구 착수 발표(KIOXIA Corporation)</strong> — 키오시아(KIOXIA)는 2026년 12월 21일 일본 우주항공연구개발기구(JAXA)가 운영하는 우주전략기금(Space Strategy Fund)의 지원 확보와 저궤도용 자가회복 SSD 연구 착수를 발표했다. 연구 목표는 반복 쓰기로 저하된 플래시 메모리 특성을 고온 기간에 회복하도록 지원하는 펌웨어 개발이다. 정확한 지원 확정일과 실제 연구 착수일은 특정되지 않았으며, 회복 기능의 달성·실증 날짜도 확인되지 않았다.<br><br><strong>② 홍칭테크놀로지, 슝안-1 컴퓨팅 탑재체 1.0 궤도 시험 성공 발표(IT之家)</strong> — IT之家와 快科技에 따르면 홍칭테크놀로지는 2026년 12월 21일 슝안-1(훙후-03)이 우주 기반 지능형 컴퓨팅 탑재체 1.0(天基智算载荷 1.0)의 궤도 시험을 최근 성공적으로 마쳤다고 발표했다. IT时代网이 전한 회사 설명에 따르면 시험 항목은 지상·우주 간 무선 음성 통화와 무선 문자 통신, 위성 탑재 지능형 에이전트와의 문자 문답이었다. 정확한 시험 실시일과 완료일은 알려지지 않았다. IT之家에 표시된 게시 시각에는 시간대가 명시되지 않았다.<br><br><strong>③ Space.com: 스페이스 엑스, 12월 18일 플로리다서 슈퍼헤비 연료 주입 시험(Space.com)</strong> — Space.com은 2026년 12월 20일 보도에서 스페이스 엑스가 2026년 12월 18일 미국 플로리다 케네디우주센터 LC-39A에서 스타십 슈퍼헤비 부스터의 지상 연료 주입 시험을 했다고 전했다. 정확한 시험 시각과 시간대는 제시되지 않았다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html",
+        "label": "kioxia.com"
+      },
+      {
+        "url": "https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html",
+        "label": "kioxia.com"
+      },
+      {
+        "url": "https://www.ftvnews.com.tw/news/detail/2026C21W0137",
+        "label": "ftvnews.com.tw"
+      },
+      {
+        "url": "https://www.ithome.com/1/044/875.htm",
+        "label": "ithome.com"
+      },
+      {
+        "url": "https://news.mydrivers.com/1/1174/1174762.htm",
+        "label": "mydrivers.com"
+      },
+      {
+        "url": "https://www.itsdw.cn/news/59876.html",
+        "label": "itsdw.cn"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+        "label": "Space.com"
+      }
+    ],
+    "video": {
+      "id": "Dm4dpBRNBBI",
+      "title": "12월 22일 | 키오시아 SSD 연구·홍칭 궤도 시험·슈퍼헤비 연료 주입"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-21": {
     "date": "2026-12-21",
     "headlines": [

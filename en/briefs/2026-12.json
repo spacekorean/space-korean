@@ -1,4 +1,58 @@
 {
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "headlines": [
+      {
+        "date": "2026-12-21",
+        "html": "<a href=\"https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html\" target=\"_blank\" rel=\"noopener\"><strong>KIOXIA announces JAXA-funded research on self-recovering SSDs for low Earth orbit</strong>: — KIOXIA Corporation</a>"
+      },
+      {
+        "date": "2026-12-21",
+        "html": "<a href=\"https://www.ithome.com/1/044/875.htm\" target=\"_blank\" rel=\"noopener\"><strong>Hongqing Technology reports successful Xiong&#x27;an-1 computing payload 1.0 orbital tests</strong>: — IT之家</a>"
+      },
+      {
+        "date": "2026-12-20",
+        "html": "<a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch\" target=\"_blank\" rel=\"noopener\"><strong>Space.com: SpaceX fueled Super Heavy in Florida on December 18</strong>: — Space.com</a>"
+      }
+    ],
+    "summary_html": "<strong>① KIOXIA announces JAXA-funded research on self-recovering SSDs for low Earth orbit(KIOXIA Corporation)</strong> — On December 21, 2026, KIOXIA announced funding under the Space Strategy Fund, administered by the Japan Aerospace Exploration Agency (JAXA), and said research on self-recovering SSDs for low Earth orbit had begun. The research aims to develop firmware supporting recovery during high-temperature periods of flash-memory characteristics degraded by repeated writes. The exact funding-award and research-start dates are unspecified, and no date for achieving or demonstrating the proposed recovery capability is established.<br><br><strong>② Hongqing Technology reports successful Xiong&#x27;an-1 computing payload 1.0 orbital tests(IT之家)</strong> — According to IT之家 and 快科技, Hongqing Technology announced on December 21, 2026, that Xiong&#x27;an-1 (Honghu-03) had recently completed successful in-orbit tests of its space-based intelligent computing payload 1.0 (天基智算载荷 1.0). IT时代网 reported the company&#x27;s test functions as wireless ground-space voice calls, wireless text messaging, and text questions and answers with an onboard intelligent agent. The exact test execution and completion dates are unknown. IT之家&#x27;s displayed publication time has no stated timezone.<br><br><strong>③ Space.com: SpaceX fueled Super Heavy in Florida on December 18(Space.com)</strong> — In a report published on December 20, 2026, Space.com said SpaceX conducted a ground fueling test with a Starship Super Heavy booster at Kennedy Space Center&#x27;s LC-39A in Florida, United States, on December 18, 2026. The exact event time and timezone were not supplied.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html",
+        "label": "kioxia.com"
+      },
+      {
+        "url": "https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html",
+        "label": "kioxia.com"
+      },
+      {
+        "url": "https://www.ftvnews.com.tw/news/detail/2026C21W0137",
+        "label": "ftvnews.com.tw"
+      },
+      {
+        "url": "https://www.ithome.com/1/044/875.htm",
+        "label": "ithome.com"
+      },
+      {
+        "url": "https://news.mydrivers.com/1/1174/1174762.htm",
+        "label": "mydrivers.com"
+      },
+      {
+        "url": "https://www.itsdw.cn/news/59876.html",
+        "label": "itsdw.cn"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+        "label": "Space.com"
+      }
+    ],
+    "video": {
+      "id": "Qi9dGrFdoR0",
+      "title": "[EN] 261222 December 22 | KIOXIA SSD Research, Hongqing Orbital Tests, Super Heavy Fueling",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-21": {
     "date": "2026-12-21",
     "headlines": [

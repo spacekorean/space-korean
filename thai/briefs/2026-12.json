@@ -1,4 +1,58 @@
 {
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "headlines": [
+      {
+        "date": "2026-12-21",
+        "html": "<a href=\"https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html\" target=\"_blank\" rel=\"noopener\"><strong>KIOXIA ประกาศได้ทุน JAXA และเริ่มวิจัย SSD ฟื้นตัวเองสำหรับวงโคจรต่ำ</strong>: — KIOXIA Corporation</a>"
+      },
+      {
+        "date": "2026-12-21",
+        "html": "<a href=\"https://www.ithome.com/1/044/875.htm\" target=\"_blank\" rel=\"noopener\"><strong>Hongqing Technology ประกาศ Xiong&#x27;an-1 ทดสอบเพย์โหลดประมวลผล 1.0 ในวงโคจรสำเร็จ</strong>: — IT之家</a>"
+      },
+      {
+        "date": "2026-12-20",
+        "html": "<a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch\" target=\"_blank\" rel=\"noopener\"><strong>Space.com: SpaceX ทดสอบเติมเชื้อเพลิง Super Heavy ที่ Florida เมื่อ 18 ธันวาคม</strong>: — Space.com</a>"
+      }
+    ],
+    "summary_html": "<strong>① KIOXIA ประกาศได้ทุน JAXA และเริ่มวิจัย SSD ฟื้นตัวเองสำหรับวงโคจรต่ำ(KIOXIA Corporation)</strong> — เมื่อ 21 ธันวาคม 2026 KIOXIA ประกาศได้รับทุนจาก Space Strategy Fund ซึ่งบริหารโดย Japan Aerospace Exploration Agency (JAXA) และเริ่มวิจัย SSD ฟื้นตัวเองสำหรับวงโคจรต่ำแล้ว. งานวิจัยมุ่งพัฒนาเฟิร์มแวร์ช่วยฟื้นคุณสมบัติหน่วยความจำแฟลชที่เสื่อมจากการเขียนซ้ำ โดยให้การฟื้นตัวเกิดในช่วงอุณหภูมิสูง. ยังไม่ระบุวันที่แน่นอนของการได้รับทุนและเริ่มวิจัย รวมถึงวันที่จะบรรลุหรือสาธิตความสามารถในการฟื้นตัวดังกล่าว.<br><br><strong>② Hongqing Technology ประกาศ Xiong&#x27;an-1 ทดสอบเพย์โหลดประมวลผล 1.0 ในวงโคจรสำเร็จ(IT之家)</strong> — IT之家 และ 快科技 รายงานว่า Hongqing Technology ประกาศเมื่อ 21 ธันวาคม 2026 ว่า Xiong&#x27;an-1 (Honghu-03) เพิ่งทดสอบเพย์โหลดประมวลผลอัจฉริยะบนอวกาศ 1.0 (天基智算载荷 1.0) ในวงโคจรสำเร็จแล้ว. IT时代网 รายงานคำอธิบายของบริษัทว่าการทดสอบครอบคลุมการโทรด้วยเสียงไร้สายและส่งข้อความไร้สายระหว่างพื้นโลกกับอวกาศ รวมถึงการถามตอบทางข้อความกับเอเจนต์อัจฉริยะบนดาวเทียม. ยังไม่ทราบวันที่แน่นอนของการดำเนินการและเสร็จสิ้นการทดสอบ. เวลาเผยแพร่ที่แสดงบน IT之家 ไม่ได้ระบุเขตเวลา.<br><br><strong>③ Space.com: SpaceX ทดสอบเติมเชื้อเพลิง Super Heavy ที่ Florida เมื่อ 18 ธันวาคม(Space.com)</strong> — Space.com รายงานเมื่อ 20 ธันวาคม 2026 ว่า SpaceX ทดสอบเติมเชื้อเพลิงบูสเตอร์ Starship Super Heavy บนพื้นดินที่ฐาน LC-39A ของ Kennedy Space Center ในรัฐ Florida สหรัฐอเมริกา เมื่อ 18 ธันวาคม 2026. ไม่ได้ระบุเวลาที่แน่นอนและเขตเวลาของการทดสอบ.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html",
+        "label": "kioxia.com"
+      },
+      {
+        "url": "https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html",
+        "label": "kioxia.com"
+      },
+      {
+        "url": "https://www.ftvnews.com.tw/news/detail/2026C21W0137",
+        "label": "ftvnews.com.tw"
+      },
+      {
+        "url": "https://www.ithome.com/1/044/875.htm",
+        "label": "ithome.com"
+      },
+      {
+        "url": "https://news.mydrivers.com/1/1174/1174762.htm",
+        "label": "mydrivers.com"
+      },
+      {
+        "url": "https://www.itsdw.cn/news/59876.html",
+        "label": "itsdw.cn"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+        "label": "Space.com"
+      }
+    ],
+    "video": {
+      "id": "Dm4dpBRNBBI",
+      "title": "12월 22일 | 키오시아 SSD 연구·홍칭 궤도 시험·슈퍼헤비 연료 주입",
+      "ko_audio": true
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-21": {
     "date": "2026-12-21",
     "headlines": [
