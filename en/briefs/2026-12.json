@@ -1,4 +1,34 @@
 {
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "headlines": [
+      {
+        "date": "2026-12-21",
+        "html": "<a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites\" target=\"_blank\" rel=\"noopener\"><strong>Starship Flight 16: first Super Heavy V3 recovery, 24 satellites deployed</strong>: — Space.com</a>"
+      }
+    ],
+    "summary_html": "<strong>① Starship Flight 16: first Super Heavy V3 recovery, 24 satellites deployed(Space.com)</strong> — According to Digital Today, SpaceX launched Starship Flight 16 from Starbase, Texas, United States, on December 21, 2026, local time, corresponding to December 22 in Korea. Space.com reported the first successful recovery of a Super Heavy V3 booster on that flight on December 21, Texas time. The outlet also reported that upper stage Ship 43 deployed all 24 Starlink V3 internet communications satellites it carried into orbit; completion was reported on December 21 in Texas and UTC, corresponding to December 22 in Korea. Space.com&#x27;s December 21 article said Ship 43 was scheduled to attempt its return on December 22, 2026, U.S. local time.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724436",
+        "label": "디지털투데이"
+      }
+    ],
+    "video": {
+      "id": "fg8VoZvbjfw",
+      "title": "[EN] 261223 Starship Flight 16: first Super Heavy V3 recovery, 24 satellites deployed",
+      "lang": "en"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-22": {
     "date": "2026-12-22",
     "headlines": [

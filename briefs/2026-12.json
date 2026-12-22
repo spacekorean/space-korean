@@ -1,4 +1,33 @@
 {
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "headlines": [
+      {
+        "date": "2026-12-21",
+        "html": "<a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites\" target=\"_blank\" rel=\"noopener\"><strong>스타십 16차 시험비행: 슈퍼헤비 V3 첫 회수·위성 24기 배치</strong>: — Space.com</a>"
+      }
+    ],
+    "summary_html": "<strong>① 스타십 16차 시험비행: 슈퍼헤비 V3 첫 회수·위성 24기 배치(Space.com)</strong> — 디지털투데이에 따르면 스페이스 엑스는 미국 텍사스주 스타베이스에서 현지 2026년 12월 21일, 한국 시각 12월 22일 스타십 16차 시험비행을 시작했다. Space.com은 텍사스 현지 12월 21일 이번 비행에서 슈퍼헤비 V3 부스터의 첫 회수가 성공했다고 전했다. 같은 매체에 따르면 상단 우주선 Ship 43은 탑재한 스타링크 V3 인터넷 통신위성 24기를 모두 궤도에 배치했으며, 배치 완료 보도 날짜는 텍사스·UTC 기준 12월 21일, 한국 기준 12월 22일이다. Space.com의 12월 21일 기사에서 Ship 43의 귀환 시도는 미국 현지 2026년 12월 22일 예정으로 제시됐다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724436",
+        "label": "디지털투데이"
+      }
+    ],
+    "video": {
+      "id": "ILlljIianEA",
+      "title": "스타십 16차 시험비행: 슈퍼헤비 V3 첫 회수·위성 24기 배치"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-22": {
     "date": "2026-12-22",
     "headlines": [
