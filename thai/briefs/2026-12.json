@@ -1,4 +1,46 @@
 {
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "headlines": [
+      {
+        "date": "2026-12-23",
+        "html": "<a href=\"https://earthjustice.org/press/2026/groups-call-on-fcc-to-reconsider-approval-for-spacex-to-launch-one-million-data-centers-into-space\" target=\"_blank\" rel=\"noopener\"><strong>ขอทบทวนการอนุญาตแบบมีเงื่อนไขสำหรับแผนดาวเทียม 1 ล้านดวงของ SpaceX</strong> — Earthjustice</a>"
+      },
+      {
+        "date": "2026-12-23",
+        "html": "<a href=\"https://www.yna.co.kr/amp/view/AKR20261223102500056\" target=\"_blank\" rel=\"noopener\"><strong>Hanwha Systems–Jeju ลงนามข้อตกลง พร้อมแผนลงทุนเอกชนระดับ 1 ล้านล้านวอนในปี 2027–2032</strong> — Yonhap News Agency</a>"
+      }
+    ],
+    "summary_html": "<strong>① ขอทบทวนการอนุญาตแบบมีเงื่อนไขสำหรับแผนดาวเทียม 1 ล้านดวงของ SpaceX(Earthjustice)</strong> — Earthjustice รายงานว่า DarkSky International, Environment America และ Public Employees for Environmental Responsibility (PEER) ซึ่งมี Earthjustice เป็นผู้แทน ยื่นคำร้องต่อ Federal Communications Commission (FCC) ให้ทบทวนการอนุญาตแก่ SpaceX เมื่อวันที่ 23 ธันวาคม 2026. ข้อเสนอ SpaceX Orbital Data Center System (Starmind) เป็นกลุ่มดาวเทียมจำนวน 1 ล้านดวง. คำสั่ง FCC วันที่ 25 พฤศจิกายน 2026 อนุมัติบางส่วนและเลื่อนการพิจารณาบางส่วนโดยมีเงื่อนไข ขอบเขตที่อนุมัติคือการสื่อสารด้วยคลื่นความถี่วิทยุสำหรับการส่งข้อมูลสถานะ การติดตาม และการสั่งการเพื่อสำรองและใช้ในภาวะฉุกเฉิน. ตามรายงานของ Earthjustice ผู้ยื่นคำร้องกล่าวอ้างในเอกสารวันที่ 23 ธันวาคมว่า FCC Space Bureau ไม่ได้วิเคราะห์ด้านสิ่งแวดล้อม สาธารณสุข หรือความปลอดภัย.<br><br><strong>② Hanwha Systems–Jeju ลงนามข้อตกลง พร้อมแผนลงทุนเอกชนระดับ 1 ล้านล้านวอนในปี 2027–2032(Yonhap News Agency)</strong> — Etoday รายงานว่า Hanwha Systems และ Jeju Special Self-Governing Province ลงนามข้อตกลงลงทุนโครงการอุตสาหกรรมอวกาศขนาดใหญ่ของ Jeju เมื่อวันที่ 23 ธันวาคม 2026 ณ Hanwha Jeju Space Center ใน Hawon Techno Campus เมือง Seogwipo ใน Jeju. ตามรายงานของ Yonhap News Agency ทั้งสองฝ่ายมีแผนลงทุนเอกชนระดับ 1 ล้านล้านวอนใน Jeju ช่วงปี 2027–2032 ครอบคลุมการผลิตดาวเทียม การควบคุม และการใช้ประโยชน์จากข้อมูล. แผนนี้รวมถึงการที่ Hanwha Systems จะขยายโรงงานผลิตดาวเทียมและสถานีภาคพื้นดินใน Jeju.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">ผลิตด้วย AI · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://earthjustice.org/press/2026/groups-call-on-fcc-to-reconsider-approval-for-spacex-to-launch-one-million-data-centers-into-space",
+        "label": "Earthjustice"
+      },
+      {
+        "url": "https://earthjustice.org/wp-content/uploads/2026/12/starmind-application-for-review.pdf",
+        "label": "Earthjustice"
+      },
+      {
+        "url": "https://www.yna.co.kr/amp/view/AKR20261223102500056",
+        "label": "Yonhap News Agency"
+      },
+      {
+        "url": "https://www.etoday.co.kr/news/view/2664763",
+        "label": "Etoday"
+      },
+      {
+        "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf?trk=public_post_comment-text#page=2",
+        "label": "Federal Communications Commission"
+      }
+    ],
+    "video": {
+      "id": "DPSKd54VEew",
+      "title": "SpaceX 허가 재검토 요청·제주 1조원대 투자 계획 | 2026-12-25",
+      "ko_audio": true
+    },
+    "ai_credit": "ผลิตด้วย AI · GPT-6 Astra"
+  },
   "2026-12-24": {
     "date": "2026-12-24",
     "headlines": [

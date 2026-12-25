@@ -1,4 +1,45 @@
 {
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "headlines": [
+      {
+        "date": "2026-12-23",
+        "html": "<a href=\"https://earthjustice.org/press/2026/groups-call-on-fcc-to-reconsider-approval-for-spacex-to-launch-one-million-data-centers-into-space\" target=\"_blank\" rel=\"noopener\"><strong>SpaceX 위성 100만 기 구상, 조건부 허가 재검토 요청</strong> — Earthjustice</a>"
+      },
+      {
+        "date": "2026-12-23",
+        "html": "<a href=\"https://www.yna.co.kr/amp/view/AKR20261223102500056\" target=\"_blank\" rel=\"noopener\"><strong>한화시스템·제주 협약 체결…2027~2032년 1조원대 민간투자 계획</strong> — Yonhap News Agency</a>"
+      }
+    ],
+    "summary_html": "<strong>① SpaceX 위성 100만 기 구상, 조건부 허가 재검토 요청(Earthjustice)</strong> — Earthjustice에 따르면 DarkSky International, Environment America, Public Employees for Environmental Responsibility(PEER)는 Earthjustice의 대리로 2026년 12월 23일 미 연방통신위원회(FCC)에 SpaceX의 허가 재검토를 요청했다. 대상인 SpaceX Orbital Data Center System(Starmind)은 위성 100만 기 규모의 컨스텔레이션 제안이다. FCC의 2026년 11월 25일 결정은 조건부 일부 승인·일부 보류였으며, 승인 범위는 백업·비상 원격측정·추적·명령용 무선주파수 통신이다. Earthjustice에 따르면 신청 단체들은 12월 23일 제출한 신청서에서 FCC 우주국이 환경·공중보건·안전 분석을 하지 않았다고 주장했다.<br><br><strong>② 한화시스템·제주 협약 체결…2027~2032년 1조원대 민간투자 계획(Yonhap News Agency)</strong> — 이투데이에 따르면 한화시스템과 제주특별자치도는 2026년 12월 23일 제주 서귀포시 하원테크노캠퍼스 내 한화 제주우주센터에서 ‘제주 우주산업 메가프로젝트’ 투자협약을 체결했다. 연합뉴스에 따르면 두 주체의 계획은 2027~2032년 제주에서 위성 제조·관제·데이터 활용에 걸쳐 1조원대 민간투자를 추진하는 것이다. 이 계획에는 한화시스템이 제주의 위성 생산시설과 지상국을 확충하는 내용도 포함된다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://earthjustice.org/press/2026/groups-call-on-fcc-to-reconsider-approval-for-spacex-to-launch-one-million-data-centers-into-space",
+        "label": "Earthjustice"
+      },
+      {
+        "url": "https://earthjustice.org/wp-content/uploads/2026/12/starmind-application-for-review.pdf",
+        "label": "Earthjustice"
+      },
+      {
+        "url": "https://www.yna.co.kr/amp/view/AKR20261223102500056",
+        "label": "Yonhap News Agency"
+      },
+      {
+        "url": "https://www.etoday.co.kr/news/view/2664763",
+        "label": "Etoday"
+      },
+      {
+        "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf?trk=public_post_comment-text#page=2",
+        "label": "Federal Communications Commission"
+      }
+    ],
+    "video": {
+      "id": "DPSKd54VEew",
+      "title": "SpaceX 허가 재검토 요청·제주 1조원대 투자 계획 | 2026-12-25"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-24": {
     "date": "2026-12-24",
     "headlines": [
