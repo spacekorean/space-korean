@@ -1,4 +1,33 @@
 {
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "headlines": [
+      {
+        "date": "2026-12-24",
+        "html": "<a href=\"https://www.cnu.com.cn/hotnews/202612/306020.html\" target=\"_blank\" rel=\"noopener\"><strong>지모우 첫 광학 연산위성 6기 설계 단계…2027년 발사 목표</strong> — 网界; attributed to PR Newswire / 美通社</a>"
+      },
+      {
+        "date": "2026-12-24",
+        "html": "<a href=\"https://egs.stcn.com/news/detail/2377265.html\" target=\"_blank\" rel=\"noopener\"><strong>우주컴퓨팅·에너지 표준 공동 개발 협약</strong> — 人民财讯, published by 证券时报网 / e公司</a>"
+      }
+    ],
+    "summary_html": "<strong>① 지모우 첫 광학 연산위성 6기 설계 단계…2027년 발사 목표(网界; attributed to PR Newswire / 美通社)</strong> — 왕제에 재게재된 PR 뉴스와이어의 2026년 12월 24일 보도자료에 따르면, 쑤이훙화촹·톈웨이 테크놀로지·즈장연구소가 이날 전략적 협력 협약을 체결했다. 보도자료는 지모우 컨스텔레이션의 첫 광학 원격탐사 연산위성 6기가 설계 단계이며, 이들 6기의 발사 목표는 2027년이라고 밝혔다. 협약에는 지모우와 싼티 연산 컨스텔레이션을 연산·데이터·모델 차원에서 연계할 계획이 담겼다.<br><br><strong>② 우주컴퓨팅·에너지 표준 공동 개발 협약(人民财讯, published by 证券时报网 / e公司)</strong> — 증권시보망에 실린 런민차이쉰 주위멍 기자의 2026년 12월 24일 보도에 따르면, 베이징 우주컴퓨팅 혁신센터와 중국에너지연구회가 이날 전략적 협력 협약 체결식을 열었다. 두 기관은 중국에너지연구회의 표준 업무 체계에 따라 우주컴퓨팅과 에너지 분야의 용어·데이터·시험 및 평가 표준을 공동 개발할 계획이다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.cnu.com.cn/hotnews/202612/306020.html",
+        "label": "网界; attributed to PR Newswire / 美通社"
+      },
+      {
+        "url": "https://egs.stcn.com/news/detail/2377265.html",
+        "label": "人民财讯, published by 证券时报网 / e公司"
+      }
+    ],
+    "video": {
+      "id": "VJ6-TofANWk",
+      "title": "지모우 2027년 발사 목표…우주컴퓨팅·에너지 표준 공동 개발 계획"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-25": {
     "date": "2026-12-25",
     "headlines": [

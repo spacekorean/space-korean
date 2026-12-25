@@ -1,4 +1,34 @@
 {
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "headlines": [
+      {
+        "date": "2026-12-24",
+        "html": "<a href=\"https://www.cnu.com.cn/hotnews/202612/306020.html\" target=\"_blank\" rel=\"noopener\"><strong>ดาวเทียมประมวลผลเชิงแสง Zhimou 6 ดวงแรกอยู่ขั้นออกแบบ ตั้งเป้าปล่อยปี 2027</strong> — 网界; attributed to PR Newswire / 美通社</a>"
+      },
+      {
+        "date": "2026-12-24",
+        "html": "<a href=\"https://egs.stcn.com/news/detail/2377265.html\" target=\"_blank\" rel=\"noopener\"><strong>ข้อตกลงร่วมพัฒนามาตรฐานการประมวลผลอวกาศและพลังงาน</strong> — 人民财讯, published by 证券时报网 / e公司</a>"
+      }
+    ],
+    "summary_html": "<strong>① ดาวเทียมประมวลผลเชิงแสง Zhimou 6 ดวงแรกอยู่ขั้นออกแบบ ตั้งเป้าปล่อยปี 2027(网界; attributed to PR Newswire / 美通社)</strong> — ข่าวประชาสัมพันธ์ PR Newswire ที่ Wangjie เผยแพร่ซ้ำเมื่อ 24 ธันวาคม 2026 ระบุว่า Suihong Huachuang, Tianwei Technology และ Zhijiang Laboratory ลงนามข้อตกลงความร่วมมือเชิงกลยุทธ์ในวันดังกล่าว. ข่าวประชาสัมพันธ์ระบุว่าดาวเทียมสำรวจระยะไกลเชิงแสงพร้อมการประมวลผล 6 ดวงแรกของกลุ่มดาวเทียม Zhimou อยู่ในขั้นออกแบบ โดยตั้งเป้าปล่อยดาวเทียมชุดเดียวกันนี้ในปี 2027. ข้อตกลงระบุแผนเชื่อมการทำงานระหว่าง Zhimou กับกลุ่มดาวเทียมประมวลผล Santi ในด้านการประมวลผล ข้อมูล และโมเดล.<br><br><strong>② ข้อตกลงร่วมพัฒนามาตรฐานการประมวลผลอวกาศและพลังงาน(人民财讯, published by 证券时报网 / e公司)</strong> — รายงานวันที่ 24 ธันวาคม 2026 ของ Zhu Yumeng ผู้สื่อข่าว Renmin Caixun ซึ่งเผยแพร่บนเว็บไซต์ Securities Times ระบุว่า Beijing Space Computing Innovation Center และ China Energy Research Society จัดพิธีลงนามข้อตกลงความร่วมมือเชิงกลยุทธ์ในวันดังกล่าว. ทั้งสองฝ่ายมีแผนใช้กรอบงานมาตรฐานของ China Energy Research Society เพื่อร่วมพัฒนามาตรฐานด้านศัพท์ ข้อมูล การทดสอบและการประเมิน สำหรับการประมวลผลอวกาศและพลังงาน.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">ผลิตด้วย AI · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.cnu.com.cn/hotnews/202612/306020.html",
+        "label": "网界; attributed to PR Newswire / 美通社"
+      },
+      {
+        "url": "https://egs.stcn.com/news/detail/2377265.html",
+        "label": "人民财讯, published by 证券时报网 / e公司"
+      }
+    ],
+    "video": {
+      "id": "VJ6-TofANWk",
+      "title": "지모우 2027년 발사 목표…우주컴퓨팅·에너지 표준 공동 개발 계획",
+      "ko_audio": true
+    },
+    "ai_credit": "ผลิตด้วย AI · GPT-6 Astra"
+  },
   "2026-12-25": {
     "date": "2026-12-25",
     "headlines": [

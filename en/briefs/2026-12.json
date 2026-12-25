@@ -1,4 +1,34 @@
 {
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "headlines": [
+      {
+        "date": "2026-12-24",
+        "html": "<a href=\"https://www.cnu.com.cn/hotnews/202612/306020.html\" target=\"_blank\" rel=\"noopener\"><strong>First 6 Zhimou optical computing satellites in design; launch targeted for 2027</strong> — 网界; attributed to PR Newswire / 美通社</a>"
+      },
+      {
+        "date": "2026-12-24",
+        "html": "<a href=\"https://egs.stcn.com/news/detail/2377265.html\" target=\"_blank\" rel=\"noopener\"><strong>Agreement outlines joint space computing–energy standards work</strong> — 人民财讯, published by 证券时报网 / e公司</a>"
+      }
+    ],
+    "summary_html": "<strong>① First 6 Zhimou optical computing satellites in design; launch targeted for 2027(网界; attributed to PR Newswire / 美通社)</strong> — A PR Newswire release republished by Wangjie on December 24, 2026 reports that Suihong Huachuang, Tianwei Technology and Zhijiang Laboratory signed a strategic cooperation agreement that day. The release says the Zhimou constellation’s first six optical remote-sensing computing satellites are in the design stage, with that same batch targeted for launch in 2027. The agreement includes plans for interoperation between Zhimou and the Santi computing constellation in computing, data and models.<br><br><strong>② Agreement outlines joint space computing–energy standards work(人民财讯, published by 证券时报网 / e公司)</strong> — A December 24, 2026 report by Renmin Caixun reporter Zhu Yumeng, published on the Securities Times website, says the Beijing Space Computing Innovation Center and China Energy Research Society held a strategic cooperation agreement signing ceremony that day. They plan to use the society’s standards framework to jointly develop terminology, data, and testing and evaluation standards for space computing and energy.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI production · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.cnu.com.cn/hotnews/202612/306020.html",
+        "label": "网界; attributed to PR Newswire / 美通社"
+      },
+      {
+        "url": "https://egs.stcn.com/news/detail/2377265.html",
+        "label": "人民财讯, published by 证券时报网 / e公司"
+      }
+    ],
+    "video": {
+      "id": "R5xnUfIwIjM",
+      "title": "[EN] 261226 Zhimou targets 2027 launch; joint space computing–energy standards planned",
+      "lang": "en"
+    },
+    "ai_credit": "AI production · GPT-6 Astra"
+  },
   "2026-12-25": {
     "date": "2026-12-25",
     "headlines": [
