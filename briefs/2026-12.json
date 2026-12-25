@@ -1,4 +1,49 @@
 {
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "headlines": [
+      {
+        "date": "2026-12-23",
+        "html": "<a href=\"https://www.stcn.com/article/detail/4393231.html\" target=\"_blank\" rel=\"noopener\"><strong>중국 두 기관, 38개 분야 담은 우주컴퓨팅 산업 지도 공동 발표</strong> — 证券时报网</a>"
+      },
+      {
+        "date": "2026-12-22",
+        "html": "<a href=\"https://abcnews.com/amp/Technology/wireStory/spacex-scores-double-catch-starship-elon-musks-drive-139128954\" target=\"_blank\" rel=\"noopener\"><strong>스타십 16차 시험 비행 첫 더블 캐치…머스크, 두 기체 재비행 계획</strong> — ABC News</a>"
+      }
+    ],
+    "summary_html": "<strong>① 중국 두 기관, 38개 분야 담은 우주컴퓨팅 산업 지도 공동 발표(证券时报网)</strong> — 인민재신(人民财讯)의 2026년 12월 23일 보도에 따르면, 베이징 우주컴퓨팅 혁신센터(北京太空算力创新中心)와 중국 전국정보기술표준화기술위원회 클라우드컴퓨팅·분산플랫폼 분과(全国信息技术标准化技术委员会云计算和分布式平台分技术委员会, SAC/TC28/SC38)가 우주컴퓨팅 산업 지도(太空算力产业图谱)를 공동 발표했습니다. 발표는 베이징에서 열린 2026 클라우드 산업·표준 응용대회(2026云产业和标准应用大会) 및 클라우드컴퓨팅 표준 회의 주간 개막식에서 이뤄졌습니다. 지도는 산업 활동을 상류·중류·하류로 나누어 38개 산업 분야를 정리합니다. 중국경제신문망(中国经济新闻网)의 2026년 12월 16일 보도에서 해당 대회가 12월 15일 진행됐음이 확인됩니다. 산업 지도의 정확한 발표일은 확인되지 않았습니다.<br><br><strong>② 스타십 16차 시험 비행 첫 더블 캐치…머스크, 두 기체 재비행 계획(ABC News)</strong> — AP통신(The Associated Press)과 조선비즈에 따르면, 스페이스 엑스(SpaceX)의 스타십(Starship)은 16차 시험 비행에서 추진체와 상단 우주선을 같은 임무 중 차례로 회수하는 첫 더블 캐치에 성공했습니다. 조선비즈는 1단 추진체 슈퍼헤비(Super Heavy)가 2026년 12월 21일 발사탑 기계팔로 회수됐다고 보도했습니다. Space.com과 조선비즈 보도를 종합하면, 상단 우주선 Ship 43은 12월 22일 지구 궤도에서 미국 텍사스주 스타베이스(Starbase)로 돌아와 발사탑 기계팔에 붙잡혔습니다. 상단 회수 시각은 보도에 사용된 미국 동부 표준시(EST)로 12월 22일 14:45(UTC 19:45), 한국 시각(KST)으로 12월 23일 04:45입니다. 조선비즈의 12월 23일 보도에 따르면, 일론 머스크(Elon Musk)는 12월 22일 발표에서 회수한 두 기체를 다시 비행시킬 계획이라고 밝혔으며 재비행 날짜는 제시되지 않았습니다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://abcnews.com/amp/Technology/wireStory/spacex-scores-double-catch-starship-elon-musks-drive-139128954",
+        "label": "ABC News"
+      },
+      {
+        "url": "https://biz.chosun.com/science-chosun/science/2026/12/23/MU4TGODEG5SDGMLFMVRGIMRWMM/",
+        "label": "조선비즈"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://biz.chosun.com/science-chosun/science/2026/12/23/GTI5V2U64FBWLIBOZMWWZYEIMU/",
+        "label": "조선비즈"
+      },
+      {
+        "url": "https://www.stcn.com/article/detail/4393231.html",
+        "label": "证券时报网"
+      },
+      {
+        "url": "https://www.cet.com.cn/cms/show-10685898.html",
+        "label": "中国经济新闻网"
+      }
+    ],
+    "video": {
+      "id": "1YKFiWoKj6k",
+      "title": "우주컴퓨팅 산업 지도 38개 분야·스타십 첫 더블 캐치 | 2026.12.24"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-23": {
     "date": "2026-12-23",
     "headlines": [

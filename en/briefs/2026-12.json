@@ -1,4 +1,50 @@
 {
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "headlines": [
+      {
+        "date": "2026-12-23",
+        "html": "<a href=\"https://www.stcn.com/article/detail/4393231.html\" target=\"_blank\" rel=\"noopener\"><strong>Two Chinese institutions jointly release a 38-category Space Computing Industry Map</strong> — 证券时报网</a>"
+      },
+      {
+        "date": "2026-12-22",
+        "html": "<a href=\"https://abcnews.com/amp/Technology/wireStory/spacex-scores-double-catch-starship-elon-musks-drive-139128954\" target=\"_blank\" rel=\"noopener\"><strong>Starship Flight 16 achieves first double catch; Musk plans to refly both vehicles</strong> — ABC News</a>"
+      }
+    ],
+    "summary_html": "<strong>① Two Chinese institutions jointly release a 38-category Space Computing Industry Map(证券时报网)</strong> — Renmin Caixun (人民财讯) reported on December 23, 2026, that the Beijing Space Computing Innovation Center (北京太空算力创新中心) and the Cloud Computing and Distributed Platforms Subcommittee of China&#x27;s National Information Technology Standardization Technical Committee (全国信息技术标准化技术委员会云计算和分布式平台分技术委员会, SAC/TC28/SC38) jointly released the Space Computing Industry Map (太空算力产业图谱). The release took place at the opening ceremony of the 2026 Cloud Industry and Standards Application Conference (2026云产业和标准应用大会) and accompanying cloud-computing standards meeting week in Beijing. The map organizes 38 industry categories into upstream, midstream and downstream activities. A December 16, 2026, report from China Economic News Network (中国经济新闻网) establishes that conference proceedings took place on December 15. The map&#x27;s exact release date remains unestablished.<br><br><strong>② Starship Flight 16 achieves first double catch; Musk plans to refly both vehicles(ABC News)</strong> — The Associated Press and ChosunBiz reported that SpaceX&#x27;s Starship achieved its first double catch on its sixteenth test flight, recovering the booster and upper stage sequentially during the same mission. ChosunBiz reported that the Super Heavy first-stage booster was recovered using launch-tower mechanical arms on December 21, 2026. Taken together, Space.com and ChosunBiz reports establish that the Ship 43 upper stage returned from Earth orbit to Starbase, Texas, United States, on December 22 and was caught by launch-tower mechanical arms. The upper-stage recovery occurred at 14:45 EST, the reporting timezone, on December 22 (19:45 UTC), corresponding to 04:45 KST on December 23. According to ChosunBiz&#x27;s December 23 report, Elon Musk announced on December 22 that he planned to refly both recovered vehicles; reflight dates were unspecified.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI production · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://abcnews.com/amp/Technology/wireStory/spacex-scores-double-catch-starship-elon-musks-drive-139128954",
+        "label": "ABC News"
+      },
+      {
+        "url": "https://biz.chosun.com/science-chosun/science/2026/12/23/MU4TGODEG5SDGMLFMVRGIMRWMM/",
+        "label": "ChosunBiz"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://biz.chosun.com/science-chosun/science/2026/12/23/GTI5V2U64FBWLIBOZMWWZYEIMU/",
+        "label": "ChosunBiz"
+      },
+      {
+        "url": "https://www.stcn.com/article/detail/4393231.html",
+        "label": "证券时报网"
+      },
+      {
+        "url": "https://www.cet.com.cn/cms/show-10685898.html",
+        "label": "中国经济新闻网"
+      }
+    ],
+    "video": {
+      "id": "_dFYBHJC0qs",
+      "title": "[EN] 261224 38-category space computing map; Starship's first double catch | December 24, 2026",
+      "lang": "en"
+    },
+    "ai_credit": "AI production · GPT-6 Astra"
+  },
   "2026-12-23": {
     "date": "2026-12-23",
     "headlines": [

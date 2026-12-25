@@ -1,4 +1,50 @@
 {
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "headlines": [
+      {
+        "date": "2026-12-23",
+        "html": "<a href=\"https://www.stcn.com/article/detail/4393231.html\" target=\"_blank\" rel=\"noopener\"><strong>2 หน่วยงานจีนร่วมเผยแพร่แผนผังอุตสาหกรรมประมวลผลในอวกาศ 38 หมวด</strong> — 证券时报网</a>"
+      },
+      {
+        "date": "2026-12-22",
+        "html": "<a href=\"https://abcnews.com/amp/Technology/wireStory/spacex-scores-double-catch-starship-elon-musks-drive-139128954\" target=\"_blank\" rel=\"noopener\"><strong>Starship ทดสอบครั้งที่ 16 ทำ double catch แรก; Musk วางแผนบินซ้ำทั้ง 2 ยาน</strong> — ABC News</a>"
+      }
+    ],
+    "summary_html": "<strong>① 2 หน่วยงานจีนร่วมเผยแพร่แผนผังอุตสาหกรรมประมวลผลในอวกาศ 38 หมวด(证券时报网)</strong> — Renmin Caixun (人民财讯) รายงานเมื่อ 23 ธันวาคม 2026 ว่า Beijing Space Computing Innovation Center (北京太空算力创新中心) และคณะอนุกรรมการคลาวด์คอมพิวติ้งและแพลตฟอร์มแบบกระจายของคณะกรรมการมาตรฐานเทคโนโลยีสารสนเทศแห่งชาติจีน (全国信息技术标准化技术委员会云计算和分布式平台分技术委员会, SAC/TC28/SC38) ร่วมเผยแพร่แผนผังอุตสาหกรรมการประมวลผลในอวกาศ (太空算力产业图谱). การเผยแพร่เกิดขึ้นในพิธีเปิดการประชุมอุตสาหกรรมคลาวด์และการประยุกต์ใช้มาตรฐานปี 2026 (2026云产业和标准应用大会) และสัปดาห์การประชุมมาตรฐานคลาวด์คอมพิวติ้งที่จัดร่วมกันใน Beijing. แผนผังจัดกิจกรรมอุตสาหกรรม 38 หมวดเป็นต้นน้ำ กลางน้ำ และปลายน้ำ. รายงานวันที่ 16 ธันวาคม 2026 ของ China Economic News Network (中国经济新闻网) ยืนยันว่ามีกิจกรรมการประชุมนี้เมื่อ 15 ธันวาคม. ยังไม่ทราบวันเผยแพร่แผนผังที่แน่นอน.<br><br><strong>② Starship ทดสอบครั้งที่ 16 ทำ double catch แรก; Musk วางแผนบินซ้ำทั้ง 2 ยาน(ABC News)</strong> — The Associated Press และ ChosunBiz รายงานว่า Starship ของ SpaceX ทำ double catch สำเร็จครั้งแรกในการทดสอบบินครั้งที่ 16 โดยกู้คืนบูสเตอร์และยานท่อนบนตามลำดับในภารกิจเดียวกัน. ChosunBiz รายงานว่าบูสเตอร์ท่อนแรก Super Heavy ถูกกู้คืนด้วยแขนกลของหอปล่อยเมื่อ 21 ธันวาคม 2026. เมื่อพิจารณารายงานของ Space.com และ ChosunBiz ร่วมกัน ยานท่อนบน Ship 43 กลับจากวงโคจรโลกมายัง Starbase รัฐ Texas สหรัฐอเมริกา เมื่อ 22 ธันวาคม และถูกจับด้วยแขนกลของหอปล่อย. การกู้คืนยานท่อนบนเกิดขึ้นวันที่ 22 ธันวาคม เวลา 14:45 EST ซึ่งเป็นเขตเวลาที่ใช้ในรายงาน หรือ 19:45 UTC ตรงกับวันที่ 23 ธันวาคม เวลา 04:45 KST. ตามรายงานของ ChosunBiz วันที่ 23 ธันวาคม Elon Musk ประกาศเมื่อ 22 ธันวาคมว่ามีแผนนำยานทั้ง 2 ที่กู้คืนมาบินอีกครั้ง โดยยังไม่ระบุวันบินซ้ำ.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">ผลิตด้วย AI · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://abcnews.com/amp/Technology/wireStory/spacex-scores-double-catch-starship-elon-musks-drive-139128954",
+        "label": "ABC News"
+      },
+      {
+        "url": "https://biz.chosun.com/science-chosun/science/2026/12/23/MU4TGODEG5SDGMLFMVRGIMRWMM/",
+        "label": "ChosunBiz"
+      },
+      {
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+        "label": "Space.com"
+      },
+      {
+        "url": "https://biz.chosun.com/science-chosun/science/2026/12/23/GTI5V2U64FBWLIBOZMWWZYEIMU/",
+        "label": "ChosunBiz"
+      },
+      {
+        "url": "https://www.stcn.com/article/detail/4393231.html",
+        "label": "证券时报网"
+      },
+      {
+        "url": "https://www.cet.com.cn/cms/show-10685898.html",
+        "label": "中国经济新闻网"
+      }
+    ],
+    "video": {
+      "id": "1YKFiWoKj6k",
+      "title": "우주컴퓨팅 산업 지도 38개 분야·스타십 첫 더블 캐치 | 2026.12.24",
+      "ko_audio": true
+    },
+    "ai_credit": "ผลิตด้วย AI · GPT-6 Astra"
+  },
   "2026-12-23": {
     "date": "2026-12-23",
     "headlines": [
