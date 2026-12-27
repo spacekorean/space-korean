@@ -1,4 +1,34 @@
 {
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "headlines": [
+      {
+        "date": "2026-12-27",
+        "html": "<a href=\"https://m.nbd.com.cn/articles/2026-12-27/4688563.html\" target=\"_blank\" rel=\"noopener\"><strong>Baidu ศึกษาปรับชิปบนพื้นฐาน Kunlunxin คาดเริ่มตรวจสอบยืนยันร่วมครึ่งหลังปี 2027</strong> — 每日经济新闻 / National Business Daily</a>"
+      },
+      {
+        "date": "2026-12-26",
+        "html": "<a href=\"https://news.bjd.com.cn/2026/12/26/12082679.shtml\" target=\"_blank\" rel=\"noopener\"><strong>เปิดตัวรายงานอวกาศของ Haidian; Beijing Satellite Town วางแผนศูนย์ทดสอบ 20,000 ตารางเมตร</strong> — 北京日报客户端 / Beijing Daily</a>"
+      }
+    ],
+    "summary_html": "<strong>① Baidu ศึกษาปรับชิปบนพื้นฐาน Kunlunxin คาดเริ่มตรวจสอบยืนยันร่วมครึ่งหลังปี 2027(每日经济新闻 / National Business Daily)</strong> — National Business Daily รายงานเมื่อ 27 ธันวาคม 2026 ถึงงานวิจัยของ Baidu ที่ได้รับข้อมูลจากการประชุมอุตสาหกรรมอวกาศแห่งอนาคตครั้งแรกเมื่อ 26 ธันวาคม 2026. Baidu กำลังศึกษาการปรับชิปให้ทนรังสีสำหรับคอมพิวเตอร์อวกาศ โดยใช้ Kunlunxin เป็นพื้นฐานและร่วมงานกับสตาร์ตอัปคอมพิวเตอร์อวกาศหลายราย. Zhang Jiannan คาดว่า Baidu จะเริ่มตรวจสอบยืนยันร่วมกับบริษัทคอมพิวเตอร์อวกาศหลายรายในครึ่งหลังของปี 2027.<br><br><strong>② เปิดตัวรายงานอวกาศของ Haidian; Beijing Satellite Town วางแผนศูนย์ทดสอบ 20,000 ตารางเมตร(北京日报客户端 / Beijing Daily)</strong> — Beijing Daily รายงานเมื่อ 26 ธันวาคม 2026 ว่ารายงานการพัฒนาอุตสาหกรรมอวกาศเชิงพาณิชย์ของเขต Haidian ใน Beijing เปิดตัวที่การประชุมอุตสาหกรรมอวกาศแห่งอนาคตครั้งแรกในวันเดียวกัน. หนังสือพิมพ์ยังรายงานว่า Beijing Satellite Town วางแผนสร้างศูนย์บริการทดสอบส่วนกลางขนาด 20,000 ตารางเมตร.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">ผลิตด้วย AI · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://m.nbd.com.cn/articles/2026-12-27/4688563.html",
+        "label": "每日经济新闻 / National Business Daily"
+      },
+      {
+        "url": "https://news.bjd.com.cn/2026/12/26/12082679.shtml",
+        "label": "北京日报客户端 / Beijing Daily"
+      }
+    ],
+    "video": {
+      "id": "zGbyVAxdx24",
+      "title": "바이두 칩 연구·베이징 위성 타운 시험시설 계획 | 2026.12.28",
+      "ko_audio": true
+    },
+    "ai_credit": "ผลิตด้วย AI · GPT-6 Astra"
+  },
   "2026-12-26": {
     "date": "2026-12-26",
     "headlines": [

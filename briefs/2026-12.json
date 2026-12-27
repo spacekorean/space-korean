@@ -1,4 +1,33 @@
 {
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "headlines": [
+      {
+        "date": "2026-12-27",
+        "html": "<a href=\"https://m.nbd.com.cn/articles/2026-12-27/4688563.html\" target=\"_blank\" rel=\"noopener\"><strong>바이두, 쿤룬신 기반 칩 개조 연구…2027년 하반기 공동 검증 예상</strong> — 每日经济新闻 / National Business Daily</a>"
+      },
+      {
+        "date": "2026-12-26",
+        "html": "<a href=\"https://news.bjd.com.cn/2026/12/26/12082679.shtml\" target=\"_blank\" rel=\"noopener\"><strong>하이뎬구 상업우주 보고서 공개…베이징 위성 타운, 20,000㎡ 시험시설 계획</strong> — 北京日报客户端 / Beijing Daily</a>"
+      }
+    ],
+    "summary_html": "<strong>① 바이두, 쿤룬신 기반 칩 개조 연구…2027년 하반기 공동 검증 예상(每日经济新闻 / National Business Daily)</strong> — 중국 매일경제신문은 2026년 12월 27일 보도에서, 2026년 12월 26일 첫 미래 우주산업대회에서 확인한 바이두의 연구를 전했다. 바이두는 쿤룬신을 기반으로 여러 우주컴퓨팅 스타트업과 우주컴퓨팅용 칩의 방사선 내성을 높이는 개조를 탐색하고 있다. 장젠난은 바이두가 여러 우주컴퓨팅 기업과 2027년 하반기에 공동 검증을 시작할 것으로 예상했다.<br><br><strong>② 하이뎬구 상업우주 보고서 공개…베이징 위성 타운, 20,000㎡ 시험시설 계획(北京日报客户端 / Beijing Daily)</strong> — 베이징일보는 2026년 12월 26일 열린 첫 미래 우주산업대회에서 베이징 하이뎬구 상업우주 산업 발전 보고서가 공개됐다고 같은 날 보도했다. 이 신문은 베이징 위성 타운이 20,000㎡ 규모의 공용 시험시설 건설을 계획하고 있다고 전했다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://m.nbd.com.cn/articles/2026-12-27/4688563.html",
+        "label": "每日经济新闻 / National Business Daily"
+      },
+      {
+        "url": "https://news.bjd.com.cn/2026/12/26/12082679.shtml",
+        "label": "北京日报客户端 / Beijing Daily"
+      }
+    ],
+    "video": {
+      "id": "zGbyVAxdx24",
+      "title": "바이두 칩 연구·베이징 위성 타운 시험시설 계획 | 2026.12.28"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-26": {
     "date": "2026-12-26",
     "headlines": [
