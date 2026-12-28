@@ -1,4 +1,30 @@
 {
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "headlines": [
+      {
+        "date": "2026-12-28",
+        "html": "<a href=\"https://www.xiongan.gov.cn/20261228/3fcde0b2f0bb452b97e2e7bfdf1368ef/c.html\" target=\"_blank\" rel=\"noopener\"><strong>Xiong&#x27;an satellite line passes integrated test review; reported capacity is 300 a year</strong> — 中国雄安官网</a>"
+      }
+    ],
+    "summary_html": "<strong>① Xiong&#x27;an satellite line passes integrated test review; reported capacity is 300 a year(中国雄安官网)</strong> — A December 28, 2026 report on the official Xiong&#x27;an website, credited to Xiong&#x27;an High-tech Zone Construction and Development Co., Ltd., says the Xiong&#x27;an Internet Satellite Smart Manufacturing Center&#x27;s production line passed an integrated test review in China&#x27;s Xiong&#x27;an High-tech Zone on December 27, 2026. People&#x27;s Daily Overseas Edition reported on December 28, 2026 that the facility has an annual production capacity of 300 satellites. That report describes five functional areas: satellite storage and preparation, final assembly and testing, environmental testing, specialized testing, and performance testing. It also describes digital management and control throughout the production process and says the line can accommodate satellites of different configurations.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI production · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.xiongan.gov.cn/20261228/3fcde0b2f0bb452b97e2e7bfdf1368ef/c.html",
+        "label": "中国雄安官网"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202612/28/content_30200182.html",
+        "label": "人民日报海外版"
+      }
+    ],
+    "video": {
+      "id": "7J74acg0D9g",
+      "title": "[EN] 261229 Xiong'an satellite line passes review | Reported capacity: 300 satellites a year",
+      "lang": "en"
+    },
+    "ai_credit": "AI production · GPT-6 Astra"
+  },
   "2026-12-28": {
     "date": "2026-12-28",
     "headlines": [

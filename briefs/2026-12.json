@@ -1,4 +1,29 @@
 {
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "headlines": [
+      {
+        "date": "2026-12-28",
+        "html": "<a href=\"https://www.xiongan.gov.cn/20261228/3fcde0b2f0bb452b97e2e7bfdf1368ef/c.html\" target=\"_blank\" rel=\"noopener\"><strong>슝안 위성 생산라인 통합시험 심사 통과…발표 생산능력 연 300기</strong> — 中国雄安官网</a>"
+      }
+    ],
+    "summary_html": "<strong>① 슝안 위성 생산라인 통합시험 심사 통과…발표 생산능력 연 300기(中国雄安官网)</strong> — 중국 슝안 공식 홈페이지가 2026년 12월 28일 게시한 슝안 고신구 건설발전유한공사 제공 보도에 따르면, 슝안 인터넷 위성 스마트 제조센터의 생산라인은 2026년 12월 27일 중국 슝안 고신구에서 통합시험 심사를 통과했다. 인민일보 해외판은 2026년 12월 28일 이 시설의 연간 생산능력을 위성 300기로 보도했다. 같은 보도는 위성 보관·준비, 총조립·시험, 환경 시험, 전문 시험, 성능 시험의 5개 기능 구역을 소개했다. 생산라인 전 과정에 디지털 관리와 제어를 적용하며, 다양한 구성의 위성을 생산라인에 투입할 수 있다고 전했다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.xiongan.gov.cn/20261228/3fcde0b2f0bb452b97e2e7bfdf1368ef/c.html",
+        "label": "中国雄安官网"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202612/28/content_30200182.html",
+        "label": "人民日报海外版"
+      }
+    ],
+    "video": {
+      "id": "XaPOjB-N4j8",
+      "title": "슝안 위성 생산라인, 통합시험 심사 통과…발표 생산능력 연 300기"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-28": {
     "date": "2026-12-28",
     "headlines": [

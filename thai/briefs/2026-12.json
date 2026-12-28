@@ -1,4 +1,30 @@
 {
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "headlines": [
+      {
+        "date": "2026-12-28",
+        "html": "<a href=\"https://www.xiongan.gov.cn/20261228/3fcde0b2f0bb452b97e2e7bfdf1368ef/c.html\" target=\"_blank\" rel=\"noopener\"><strong>สายการผลิตดาวเทียม Xiong&#x27;an ผ่านการประเมินทดสอบ รายงานกำลังการผลิตปีละ 300 ดวง</strong> — 中国雄安官网</a>"
+      }
+    ],
+    "summary_html": "<strong>① สายการผลิตดาวเทียม Xiong&#x27;an ผ่านการประเมินทดสอบ รายงานกำลังการผลิตปีละ 300 ดวง(中国雄安官网)</strong> — เว็บไซต์ทางการ Xiong&#x27;an เผยแพร่รายงานเมื่อ 28 ธันวาคม 2026 โดยระบุแหล่งข้อมูลเป็น Xiong&#x27;an High-tech Zone Construction and Development Co., Ltd. ว่าสายการผลิตของศูนย์ผลิตดาวเทียมอินเทอร์เน็ตอัจฉริยะ Xiong&#x27;an ผ่านการประเมินทดสอบแบบบูรณาการที่ Xiong&#x27;an High-tech Zone ประเทศจีน เมื่อ 27 ธันวาคม 2026. People&#x27;s Daily Overseas Edition รายงานเมื่อ 28 ธันวาคม 2026 ว่าศูนย์มีกำลังการผลิตดาวเทียม 300 ดวงต่อปี. รายงานเดียวกันระบุพื้นที่ใช้งาน 5 ประเภท ได้แก่ การจัดเก็บและเตรียมดาวเทียม การประกอบขั้นสุดท้ายและทดสอบ การทดสอบสิ่งแวดล้อม การทดสอบเฉพาะทาง และการทดสอบสมรรถนะ. รายงานยังระบุว่ามีการจัดการและควบคุมแบบดิจิทัลตลอดกระบวนการผลิต และสายการผลิตสามารถรองรับดาวเทียมที่มีรูปแบบแตกต่างกันได้.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">ผลิตด้วย AI · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.xiongan.gov.cn/20261228/3fcde0b2f0bb452b97e2e7bfdf1368ef/c.html",
+        "label": "中国雄安官网"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202612/28/content_30200182.html",
+        "label": "人民日报海外版"
+      }
+    ],
+    "video": {
+      "id": "XaPOjB-N4j8",
+      "title": "슝안 위성 생산라인, 통합시험 심사 통과…발표 생산능력 연 300기",
+      "ko_audio": true
+    },
+    "ai_credit": "ผลิตด้วย AI · GPT-6 Astra"
+  },
   "2026-12-28": {
     "date": "2026-12-28",
     "headlines": [
