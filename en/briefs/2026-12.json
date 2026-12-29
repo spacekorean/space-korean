@@ -1,4 +1,38 @@
 {
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "headlines": [
+      {
+        "date": "2026-12-29",
+        "html": "<a href=\"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901365.pdf\" target=\"_blank\" rel=\"noopener\"><strong>ADA Space reports factory release of 9 Star-Compute Group 04 AI computing satellites</strong> — Adaspace Technology Co., Ltd., via HKEXnews</a>"
+      },
+      {
+        "date": "2026-12-29",
+        "html": "<a href=\"https://www.xinhuanet.com/20261229/b7e7ca577caf4391b6ff145270ecbd57/c.html\" target=\"_blank\" rel=\"noopener\"><strong>China reports 99 launches for 2026; CNSA director forecasts over 100 in 2027</strong> — 新华社 (Xinhua News Agency)</a>"
+      }
+    ],
+    "summary_html": "<strong>① ADA Space reports factory release of 9 Star-Compute Group 04 AI computing satellites(Adaspace Technology Co., Ltd., via HKEXnews)</strong> — ADA Space announced that it completed factory release of nine Star-Compute Project Group 04 AI computing satellites at its Taizhou facilities on December 29, 2026. The company said it independently developed all nine, including SenseTime Tianquan No. 1 and No. 2, and that all met every performance specification and passed testing before release. It plans to launch them at an opportune time in the near future.<br><br><strong>② China reports 99 launches for 2026; CNSA director forecasts over 100 in 2027(新华社 (Xinhua News Agency))</strong> — On December 29, 2026, Xinhua cited the China National Space Administration in reporting a record annual tally of 99 Chinese space launches for 2026. That total included 66 commercial launches. In the same report, the agency&#x27;s director, Shan Zhongde, forecast that China&#x27;s space launches would exceed 100 in 2027.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI production · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901365.pdf",
+        "label": "Adaspace Technology Co., Ltd., via HKEXnews"
+      },
+      {
+        "url": "https://hk.stockstar.com/IG2026122900035716.shtml",
+        "label": "智通财经 (Zhitong Finance), syndicated by 证券之星 (Stockstar)"
+      },
+      {
+        "url": "https://www.xinhuanet.com/20261229/b7e7ca577caf4391b6ff145270ecbd57/c.html",
+        "label": "新华社 (Xinhua News Agency)"
+      }
+    ],
+    "video": {
+      "id": "M_zI2hH97EI",
+      "title": "[EN] 261230 ADA Space reports factory release of 9 Star-Compute Group 04 AI satellites",
+      "lang": "en"
+    },
+    "ai_credit": "AI production · GPT-6 Astra"
+  },
   "2026-12-29": {
     "date": "2026-12-29",
     "headlines": [

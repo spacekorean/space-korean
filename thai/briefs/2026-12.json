@@ -1,4 +1,38 @@
 {
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "headlines": [
+      {
+        "date": "2026-12-29",
+        "html": "<a href=\"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901365.pdf\" target=\"_blank\" rel=\"noopener\"><strong>ADA Space เผยดาวเทียมประมวลผล AI กลุ่ม 04 โครงการ Star-Compute 9 ดวงออกจากโรงงานแล้ว</strong> — Adaspace Technology Co., Ltd., via HKEXnews</a>"
+      },
+      {
+        "date": "2026-12-29",
+        "html": "<a href=\"https://www.xinhuanet.com/20261229/b7e7ca577caf4391b6ff145270ecbd57/c.html\" target=\"_blank\" rel=\"noopener\"><strong>จีนรายงานการปล่อยสู่อวกาศ 99 ครั้งในปี 2026 ผู้อำนวยการ CNSA คาดปี 2027 เกิน 100 ครั้ง</strong> — 新华社 (Xinhua News Agency)</a>"
+      }
+    ],
+    "summary_html": "<strong>① ADA Space เผยดาวเทียมประมวลผล AI กลุ่ม 04 โครงการ Star-Compute 9 ดวงออกจากโรงงานแล้ว(Adaspace Technology Co., Ltd., via HKEXnews)</strong> — ADA Space ประกาศว่า ดาวเทียมประมวลผล AI กลุ่ม 04 ของโครงการ Star-Compute ทั้ง 9 ดวงออกจากโรงงานของบริษัทที่ Taizhou เมื่อวันที่ 29 ธันวาคม 2026. บริษัทระบุว่าได้พัฒนาทั้ง 9 ดวงเอง รวมถึง SenseTime Tianquan No. 1 และ No. 2 โดยสมรรถนะทุกด้านตรงตามข้อกำหนดการออกแบบ และผ่านการทดสอบก่อนออกจากโรงงาน. บริษัทมีแผนปล่อยในเร็ว ๆ นี้ โดยเลือกจังหวะที่เหมาะสม.<br><br><strong>② จีนรายงานการปล่อยสู่อวกาศ 99 ครั้งในปี 2026 ผู้อำนวยการ CNSA คาดปี 2027 เกิน 100 ครั้ง(新华社 (Xinhua News Agency))</strong> — Xinhua รายงานเมื่อวันที่ 29 ธันวาคม 2026 โดยอ้างองค์การบริหารอวกาศแห่งชาติจีนว่า จีนมีการปล่อยสู่อวกาศในปี 2026 รวม 99 ครั้ง เป็นสถิติสูงสุดรายปี. ในจำนวนนี้เป็นการปล่อยเชิงพาณิชย์ 66 ครั้ง. ในรายงานเดียวกัน Shan Zhongde ผู้อำนวยการองค์การฯ คาดว่าจีนจะมีการปล่อยสู่อวกาศเกิน 100 ครั้งในปี 2027.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">ผลิตด้วย AI · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901365.pdf",
+        "label": "Adaspace Technology Co., Ltd., via HKEXnews"
+      },
+      {
+        "url": "https://hk.stockstar.com/IG2026122900035716.shtml",
+        "label": "智通财经 (Zhitong Finance), syndicated by 证券之星 (Stockstar)"
+      },
+      {
+        "url": "https://www.xinhuanet.com/20261229/b7e7ca577caf4391b6ff145270ecbd57/c.html",
+        "label": "新华社 (Xinhua News Agency)"
+      }
+    ],
+    "video": {
+      "id": "vrutEC-5a34",
+      "title": "ADA Space, 싱쏸 계획 04그룹 AI 위성 9기 출고 발표",
+      "ko_audio": true
+    },
+    "ai_credit": "ผลิตด้วย AI · GPT-6 Astra"
+  },
   "2026-12-29": {
     "date": "2026-12-29",
     "headlines": [
