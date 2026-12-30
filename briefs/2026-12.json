@@ -1,4 +1,37 @@
 {
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "headlines": [
+      {
+        "date": "2026-12-30",
+        "html": "<a href=\"https://www.basenor.com/blogs/news/musk-teases-starmind-satellites-jumping-to-300-400kw-of-solar-power\" target=\"_blank\" rel=\"noopener\"><strong>머스크, 스타마인드 위성당 태양광 전력 증대 가능성 언급</strong> — BASENOR</a>"
+      },
+      {
+        "date": "2026-12-30",
+        "html": "<a href=\"https://www.cas.cn/cm/202612/t20261230_5127706.shtml\" target=\"_blank\" rel=\"noopener\"><strong>중국청년보, 페타플롭급 컴퓨터 탑재 위성의 궤도 검증 보도</strong> — Chinese Academy of Sciences</a>"
+      }
+    ],
+    "summary_html": "<strong>① 머스크, 스타마인드 위성당 태양광 전력 증대 가능성 언급(BASENOR)</strong> — 일론 머스크는 2026년 12월 30일(UTC) 스타마인드 위성 한 기당 태양광 전력을 약 300kW로 높일 수 있으며, 400kW가 될 가능성도 있다고 밝혔다. 머스크는 그 이유가 발언 시점으로부터 몇 주 안에 드러날 것이라고 말했다.<br><br><strong>② 중국청년보, 페타플롭급 컴퓨터 탑재 위성의 궤도 검증 보도(Chinese Academy of Sciences)</strong> — 중국과학원이 재게시한 중국청년보의 2026년 12월 30일 보도는 중국과학원 계산기술연구소 한인허 연구팀의 페타플롭급 컴퓨터를 소개했다. 보도된 연산 능력 등급은 약 1PFLOP/s, 즉 초당 약 10^15회의 부동소수점 연산에 해당한다. 이 컴퓨터는 2026년 11월 말 위성 한 기에 탑재됐다. 보도 시점에 위성은 이미 성공적으로 발사됐으며, 지구 궤도에서 검증 시험을 진행 중이었다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.basenor.com/blogs/news/musk-teases-starmind-satellites-jumping-to-300-400kw-of-solar-power",
+        "label": "BASENOR"
+      },
+      {
+        "url": "https://www.cas.cn/cm/202612/t20261230_5127706.shtml",
+        "label": "Chinese Academy of Sciences"
+      },
+      {
+        "url": "https://www.xitter.cf/elonmusk/status/2138277535976931511",
+        "label": "teapawt"
+      }
+    ],
+    "video": {
+      "id": "2gg9Y0mQHVo",
+      "title": "스타마인드 태양광 전력 증대 가능성 | 페타플롭급 컴퓨터 궤도 검증"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  },
   "2026-12-30": {
     "date": "2026-12-30",
     "headlines": [

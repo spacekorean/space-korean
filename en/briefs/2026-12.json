@@ -1,4 +1,38 @@
 {
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "headlines": [
+      {
+        "date": "2026-12-30",
+        "html": "<a href=\"https://www.basenor.com/blogs/news/musk-teases-starmind-satellites-jumping-to-300-400kw-of-solar-power\" target=\"_blank\" rel=\"noopener\"><strong>Musk suggests possible solar power increase per Starmind satellite</strong> — BASENOR</a>"
+      },
+      {
+        "date": "2026-12-30",
+        "html": "<a href=\"https://www.cas.cn/cm/202612/t20261230_5127706.shtml\" target=\"_blank\" rel=\"noopener\"><strong>China Youth Daily reports orbital validation of satellite carrying petaflop-class computer</strong> — Chinese Academy of Sciences</a>"
+      }
+    ],
+    "summary_html": "<strong>① Musk suggests possible solar power increase per Starmind satellite(BASENOR)</strong> — On December 30, 2026 (UTC), Elon Musk said solar power per Starmind satellite could increase to approximately 300 kW, possibly 400 kW. Musk said the reasons would become clear within a few weeks of his statement.<br><br><strong>② China Youth Daily reports orbital validation of satellite carrying petaflop-class computer(Chinese Academy of Sciences)</strong> — A December 30, 2026 report by China Youth Daily, republished by the Chinese Academy of Sciences, described a petaflop-class computer from Han Yinhe&#x27;s team at the academy&#x27;s Institute of Computing Technology. The reported capability class is roughly 1 PFLOP/s, or 10^15 floating-point operations per second. The computer was installed on a satellite in late November 2026. By the report date, the satellite had already launched successfully and was undergoing validation tests in Earth orbit.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI production · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.basenor.com/blogs/news/musk-teases-starmind-satellites-jumping-to-300-400kw-of-solar-power",
+        "label": "BASENOR"
+      },
+      {
+        "url": "https://www.cas.cn/cm/202612/t20261230_5127706.shtml",
+        "label": "Chinese Academy of Sciences"
+      },
+      {
+        "url": "https://www.xitter.cf/elonmusk/status/2138277535976931511",
+        "label": "teapawt"
+      }
+    ],
+    "video": {
+      "id": "hL2yYB7S6yM",
+      "title": "[EN] 261231 Starmind Solar Power May Rise | Petaflop-Class Computer in Orbital Tests",
+      "lang": "en"
+    },
+    "ai_credit": "AI production · GPT-6 Astra"
+  },
   "2026-12-30": {
     "date": "2026-12-30",
     "headlines": [

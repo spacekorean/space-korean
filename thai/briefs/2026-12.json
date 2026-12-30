@@ -1,4 +1,38 @@
 {
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "headlines": [
+      {
+        "date": "2026-12-30",
+        "html": "<a href=\"https://www.basenor.com/blogs/news/musk-teases-starmind-satellites-jumping-to-300-400kw-of-solar-power\" target=\"_blank\" rel=\"noopener\"><strong>Musk ระบุว่าอาจเพิ่มพลังงานแสงอาทิตย์ต่อดาวเทียม Starmind</strong> — BASENOR</a>"
+      },
+      {
+        "date": "2026-12-30",
+        "html": "<a href=\"https://www.cas.cn/cm/202612/t20261230_5127706.shtml\" target=\"_blank\" rel=\"noopener\"><strong>China Youth Daily รายงานการทดสอบในวงโคจรของดาวเทียมติดคอมพิวเตอร์ระดับเพตาฟลอป</strong> — Chinese Academy of Sciences</a>"
+      }
+    ],
+    "summary_html": "<strong>① Musk ระบุว่าอาจเพิ่มพลังงานแสงอาทิตย์ต่อดาวเทียม Starmind(BASENOR)</strong> — เมื่อ 30 ธันวาคม 2026 ตามเวลา UTC Elon Musk ระบุว่าพลังงานแสงอาทิตย์ต่อดาวเทียม Starmind อาจเพิ่มเป็นราว 300 กิโลวัตต์ หรืออาจเป็น 400 กิโลวัตต์. Musk กล่าวว่าเหตุผลจะชัดเจนภายในไม่กี่สัปดาห์นับจากคำกล่าวของเขา.<br><br><strong>② China Youth Daily รายงานการทดสอบในวงโคจรของดาวเทียมติดคอมพิวเตอร์ระดับเพตาฟลอป(Chinese Academy of Sciences)</strong> — รายงานวันที่ 30 ธันวาคม 2026 ของ China Youth Daily ซึ่ง Chinese Academy of Sciences เผยแพร่ซ้ำ กล่าวถึงคอมพิวเตอร์ระดับเพตาฟลอปของทีม Han Yinhe แห่ง Institute of Computing Technology ของสถาบันดังกล่าว. ระดับขีดความสามารถที่รายงานคือประมาณ 1 PFLOP/s หรือการคำนวณแบบทศนิยมลอยตัวราว 10^15 ครั้งต่อวินาที. คอมพิวเตอร์นี้ติดตั้งบนดาวเทียมในปลายพฤศจิกายน 2026. ณ วันที่รายงาน ดาวเทียมถูกส่งขึ้นสำเร็จแล้วและกำลังทดสอบยืนยันการทำงานในวงโคจรโลก.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">ผลิตด้วย AI · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://www.basenor.com/blogs/news/musk-teases-starmind-satellites-jumping-to-300-400kw-of-solar-power",
+        "label": "BASENOR"
+      },
+      {
+        "url": "https://www.cas.cn/cm/202612/t20261230_5127706.shtml",
+        "label": "Chinese Academy of Sciences"
+      },
+      {
+        "url": "https://www.xitter.cf/elonmusk/status/2138277535976931511",
+        "label": "teapawt"
+      }
+    ],
+    "video": {
+      "id": "2gg9Y0mQHVo",
+      "title": "스타마인드 태양광 전력 증대 가능성 | 페타플롭급 컴퓨터 궤도 검증",
+      "ko_audio": true
+    },
+    "ai_credit": "ผลิตด้วย AI · GPT-6 Astra"
+  },
   "2026-12-30": {
     "date": "2026-12-30",
     "headlines": [
