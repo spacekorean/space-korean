@@ -1,0 +1,40 @@
+{
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "headlines": [
+      {
+        "date": "2026-12-30",
+        "html": "<a href=\"https://arxiv.org/pdf/2612.47950\" target=\"_blank\" rel=\"noopener\"><strong>Notre Dame orbital data center model: about 9,100 m² of radiators for a 10 MW IT load</strong> — arXiv</a>"
+      },
+      {
+        "date": "2026-12-29",
+        "html": "<a href=\"https://www.sheitc.sh.gov.cn/cyfz/20261229/7ccbdf452b884be28942ab90bb75e609.html\" target=\"_blank\" rel=\"noopener\"><strong>Shanghai explores computing constellations and space-ground computing coordination in 2027–2030 plan</strong> — 上海市经济和信息化委员会</a>"
+      }
+    ],
+    "summary_html": "<strong>① Notre Dame orbital data center model: about 9,100 m² of radiators for a 10 MW IT load(arXiv)</strong> — In an arXiv preprint submitted on December 30, 2026, Notre Dame researchers calculate that a reference orbital data center with a 10 MW IT load needs approximately 9,100 m² of radiator planform area, assuming a radiator temperature of 340 K (about 67°C). Their SSO-B reference case models sustained operation at the full 10.2 MW electrical load through the longest eclipse. Its 41.1 metric tonnes of batteries account for approximately 14.5% of the 283.9 metric tonnes of total system mass tabulated in the paper.<br><br><strong>② Shanghai explores computing constellations and space-ground computing coordination in 2027–2030 plan(上海市经济和信息化委员会)</strong> — The Shanghai Municipal Commission of Economy and Informatization published the notice for the Shanghai Action Plan for High-Quality Development of New Information Infrastructure (2027–2030) on December 29, 2026; the notice was signed on December 22, 2026. According to the plan reported and reproduced by CLS on December 30, 2026, it explores computing-constellation planning and coordination across multiple orbits. It also explores integrated coordination between space-based computing and terrestrial AI computing. The satellite-internet deployment section sets an aspirational target for Shanghai enterprises to operate more than 3,000 satellites in orbit by 2030.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI production · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://arxiv.org/pdf/2612.47950",
+        "label": "arXiv"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.47950",
+        "label": "arXiv"
+      },
+      {
+        "url": "https://www.sheitc.sh.gov.cn/cyfz/20261229/7ccbdf452b884be28942ab90bb75e609.html",
+        "label": "上海市经济和信息化委员会"
+      },
+      {
+        "url": "https://www.cls.cn/detail/2577193",
+        "label": "财联社 (CLS)"
+      }
+    ],
+    "video": {
+      "id": "1AHe2IEJyYs",
+      "title": "[EN] 270101 Orbital computing: radiator estimates and Shanghai's 2027–2030 plan",
+      "lang": "en"
+    },
+    "ai_credit": "AI production · GPT-6 Astra"
+  }
+}

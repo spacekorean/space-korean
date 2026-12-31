@@ -1,0 +1,39 @@
+{
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "headlines": [
+      {
+        "date": "2026-12-30",
+        "html": "<a href=\"https://arxiv.org/pdf/2612.47950\" target=\"_blank\" rel=\"noopener\"><strong>노터데임대 우주 데이터센터 모델: IT 부하 10 MW에 방열판 약 9,100 m²</strong> — arXiv</a>"
+      },
+      {
+        "date": "2026-12-29",
+        "html": "<a href=\"https://www.sheitc.sh.gov.cn/cyfz/20261229/7ccbdf452b884be28942ab90bb75e609.html\" target=\"_blank\" rel=\"noopener\"><strong>상하이 2027–2030 계획, 연산 컨스텔레이션·우주와 지상 연산 연계 모색</strong> — 上海市经济和信息化委员会</a>"
+      }
+    ],
+    "summary_html": "<strong>① 노터데임대 우주 데이터센터 모델: IT 부하 10 MW에 방열판 약 9,100 m²(arXiv)</strong> — 노터데임대 연구진이 2026년 12월 30일 arXiv에 제출한 프리프린트는 우주 데이터센터의 IT 부하 10 MW와 방열판 온도 340 K(약 67°C)를 가정해 방열판 평면적이 약 9,100 m² 필요하다고 계산했다. 같은 연구의 SSO-B 기준 사례는 가장 긴 지구 그림자 구간에서도 전체 전기 부하 10.2 MW를 유지하도록 모델링했다. 이 사례의 배터리 질량은 41.1톤으로, 표에 제시된 전체 시스템 질량 283.9톤의 약 14.5%다.<br><br><strong>② 상하이 2027–2030 계획, 연산 컨스텔레이션·우주와 지상 연산 연계 모색(上海市经济和信息化委员会)</strong> — 상하이시 경제정보화위원회는 2026년 12월 29일 상하이시 신형 정보 인프라 고품질 발전 행동계획(2027–2030년) 공고를 게시했으며, 문서 서명일은 2026년 12월 22일이다. CLS가 2026년 12월 30일 보도하고 전재한 계획에는 연산 컨스텔레이션 구상과 다중 궤도 간 연계를 탐색하는 내용이 담겼다. 우주 기반 연산과 지상 AI 연산의 통합 협력도 모색한다. 위성 인터넷 배치 항목에서는 2030년까지 상하이 기업이 운영하는 궤도상 위성 수가 3,000기를 넘도록 하는 것을 목표로 제시했다.<div class=\"ai-model-credit\" style=\"text-align:right;font-size:11px;opacity:.65;margin-top:12px\">AI 제작 · GPT-6 Astra</div>",
+    "sources": [
+      {
+        "url": "https://arxiv.org/pdf/2612.47950",
+        "label": "arXiv"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.47950",
+        "label": "arXiv"
+      },
+      {
+        "url": "https://www.sheitc.sh.gov.cn/cyfz/20261229/7ccbdf452b884be28942ab90bb75e609.html",
+        "label": "上海市经济和信息化委员会"
+      },
+      {
+        "url": "https://www.cls.cn/detail/2577193",
+        "label": "财联社 (CLS)"
+      }
+    ],
+    "video": {
+      "id": "OYN1bSsiNlA",
+      "title": "우주 연산: 방열판 계산과 상하이의 2027–2030 계획"
+    },
+    "ai_credit": "AI 제작 · GPT-6 Astra"
+  }
+}
